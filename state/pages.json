@@ -155,7 +155,7 @@
 "misses": 0
 },
 "https://211lifeline.org/detailprint.php?id=7332444": {
-"status": "ok",
+"status": "http 500",
 "facts": {
 "phones": [
 "5852437100",
@@ -473,7 +473,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -587,7 +587,7 @@
 "misses": 0
 },
 "https://buffalo.com/community/haircuts-for-those-in-need-offers-transformational-trims/article_c5265b8e-6ebb-11ef-8533-2b87ecbd01f2.html": {
-"status": "http 429",
+"status": "ok",
 "facts": {
 "phones": [],
 "times": []
@@ -622,7 +622,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 62,
+"misses": 63,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -651,8 +651,18 @@
 "https://cawfny.com/career-centers/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"5852685176",
+"5852689237",
+"7163723564",
+"7163731880",
+"7168060060"
+],
+"times": [
+"4:30pm",
+"8:00am",
+"8:30am"
+]
 },
 "seen": "2026-11-29",
 "misses": 0
@@ -672,7 +682,10 @@
 "https://ccwny.org/catholic-charities-hosting-back-to-school-socks-and-undergarment-drive-2/": {
 "status": "ok",
 "facts": {
-"phones": [],
+"phones": [
+"7162181400",
+"7163720101"
+],
 "times": []
 },
 "seen": "2026-11-29",
@@ -1448,7 +1461,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2438,7 +2451,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2532,7 +2545,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2931,7 +2944,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3267,7 +3280,7 @@
 "misses": 0
 },
 "https://discoverniagara.org/discover/nfpl": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "7162864894",
@@ -3392,7 +3405,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3691,7 +3704,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3757,7 +3770,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 85,
+"misses": 86,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4423,7 +4436,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4431,7 +4444,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4485,7 +4498,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 110,
+"misses": 111,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4555,8 +4568,29 @@
 "https://lewiscountyny.gov/departments/community-services/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"3152040499",
+"3153765313",
+"3153765450",
+"3153765858",
+"3153768202",
+"3153772000",
+"3153776002",
+"3154050696",
+"3154933300",
+"3155412411",
+"3157356477",
+"3157551251",
+"3157670908",
+"3157779797",
+"3157795060",
+"3157884660",
+"3158363735"
+],
+"times": [
+"4:30pm",
+"8:30am"
+]
 },
 "seen": "2026-11-29",
 "misses": 0
@@ -4564,8 +4598,23 @@
 "https://lewiscountyny.gov/departments/office-for-the-aging/food-and-meals/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"3153488542",
+"3153767001",
+"3153772000",
+"3153772041",
+"3154080738",
+"3154664256",
+"3156884137"
+],
+"times": [
+"11:30am",
+"11:45am",
+"12:00pm",
+"2:00pm",
+"4:00pm",
+"8:00am"
+]
 },
 "seen": "2026-11-29",
 "misses": 0
@@ -4580,7 +4629,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4733,8 +4782,39 @@
 "https://mohawkvalleyliving.com/giving-back/feeding-hope-across-the-mohawk-valley/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"3154293310",
+"3155259206",
+"3157353289",
+"3158949917",
+"3159275021",
+"5182342568",
+"5182343581",
+"5187257110",
+"5187525270",
+"5187740872",
+"5188424202",
+"6075478902"
+],
+"times": [
+"10:00am",
+"11:00am",
+"11:30am",
+"12:00pm",
+"12:30pm",
+"1:00pm",
+"1:30pm",
+"2:00pm",
+"3:00pm",
+"3:30pm",
+"4:00pm",
+"4:30pm",
+"5:00pm",
+"5:30pm",
+"6:00pm",
+"8:30am",
+"9:00am"
+]
 },
 "seen": "2026-11-29",
 "misses": 0
@@ -4754,7 +4834,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 9,
+"misses": 10,
 "first_miss": "2026-11-25",
 "reported": true
 },
@@ -5740,11 +5820,11 @@
 "5854663737",
 "5855931090",
 "5855935600",
-"5859282544",
+"5859681666",
 "5859732222",
-"6073563608",
 "6074788448",
-"6075873992"
+"6075873992",
+"6075878877"
 ],
 "times": []
 },
@@ -6006,7 +6086,10 @@
 "https://senecacountyhealthny.gov/?p=6012": {
 "status": "ok",
 "facts": {
-"phones": [],
+"phones": [
+"3155391920",
+"3155391945"
+],
 "times": []
 },
 "seen": "2026-11-29",
@@ -6188,7 +6271,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6199,7 +6282,7 @@
 "times": []
 },
 "seen": "2026-11-29",
-"misses": 35,
+"misses": 36,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6257,7 +6340,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7124,7 +7207,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7132,7 +7215,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7454,7 +7537,7 @@
 ]
 },
 "seen": "2026-11-29",
-"misses": 22,
+"misses": 23,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -8713,8 +8796,14 @@
 "https://www.fjcsafe.org/contact/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"7165587233"
+],
+"times": [
+"4:00pm",
+"5pm",
+"8:30am"
+]
 },
 "seen": "2026-11-29",
 "misses": 0
@@ -8759,7 +8848,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9398,7 +9487,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9406,7 +9495,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 18,
+"misses": 19,
 "first_miss": "2026-11-20",
 "reported": true
 },
@@ -9437,7 +9526,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9467,7 +9556,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 88,
+"misses": 89,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -9546,7 +9635,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9554,7 +9643,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9928,7 +10017,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10484,7 +10573,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10492,7 +10581,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 73,
+"misses": 74,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10593,7 +10682,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-29",
-"misses": 78,
+"misses": 79,
 "first_miss": "2026-10-21",
 "reported": true
 },

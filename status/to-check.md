@@ -1,4 +1,4 @@
-# To check (2026-11-29 05:25 New York time)
+# To check (2026-11-29 13:41 New York time)
 
 Call these places to confirm. When you do, add a correction (see corrections/README.md).
 
@@ -21,5 +21,4 @@ Call these places to confirm. When you do, add a correction (see corrections/REA
 - [ ] **Allegany County Youth Bureau** · 585-268-5394 · https://opendatany.com/criminal-justice.php?id=32 (phone numbers changed)
 - [ ] **Seneca County Public Health** · 315-539-1920 · https://senecacountyhealthny.gov/?p=6012 (phone numbers changed)
 - [ ] **Family Justice Center of Erie County** · 716-558-7233 · https://www.fjcsafe.org/contact/ (phone numbers and hours changed)
-- [ ] **Fredonia First Baptist Church Clothes Closet** · no phone · https://www.wpkyonline.com/?p=117239 (hours changed)
 
