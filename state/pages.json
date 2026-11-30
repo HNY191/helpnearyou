@@ -1,6 +1,6 @@
 {
 "https://211lifeline.org/detail.php?id=7332581": {
-"status": "http 500",
+"status": "ok",
 "facts": {
 "phones": [
 "5853355052",
@@ -64,7 +64,7 @@
 "misses": 0
 },
 "https://211lifeline.org/detail.php?id=7335755": {
-"status": "http 500",
+"status": "ok",
 "facts": {
 "phones": [
 "3157853283",
@@ -138,7 +138,7 @@
 "misses": 0
 },
 "https://211lifeline.org/detail.php?id=7335855": {
-"status": "ok",
+"status": "http 500",
 "facts": {
 "phones": [
 "6074332343",
@@ -155,7 +155,7 @@
 "misses": 0
 },
 "https://211lifeline.org/detailprint.php?id=7332444": {
-"status": "http 500",
+"status": "ok",
 "facts": {
 "phones": [
 "5852437100",
@@ -188,7 +188,7 @@
 "misses": 0
 },
 "https://211lifeline.org/detailprint.php?id=7332619": {
-"status": "ok",
+"status": "http 500",
 "facts": {
 "phones": [
 "5857535100",
@@ -344,7 +344,7 @@
 "misses": 0
 },
 "https://211lifeline.org/detailprint.php?id=7337825": {
-"status": "http 500",
+"status": "ok",
 "facts": {
 "phones": [
 "5187927143"
@@ -473,7 +473,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -587,7 +587,7 @@
 "misses": 0
 },
 "https://buffalo.com/community/haircuts-for-those-in-need-offers-transformational-trims/article_c5265b8e-6ebb-11ef-8533-2b87ecbd01f2.html": {
-"status": "ok",
+"status": "http 429",
 "facts": {
 "phones": [],
 "times": []
@@ -622,7 +622,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 64,
+"misses": 65,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1446,7 +1446,7 @@
 "misses": 0
 },
 "https://cityharvest.org/food-map/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "6464120600",
@@ -1461,7 +1461,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2451,7 +2451,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2545,7 +2545,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2944,7 +2944,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3280,7 +3280,7 @@
 "misses": 0
 },
 "https://discoverniagara.org/discover/nfpl": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162864894",
@@ -3405,7 +3405,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3537,9 +3537,7 @@
 "3154371899"
 ],
 "times": [
-"1:00pm",
 "4:30pm",
-"8:00am",
 "8am"
 ]
 },
@@ -3704,7 +3702,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3743,7 +3741,7 @@
 "misses": 0
 },
 "https://gis.tiogacountyny.gov/departments/mental-hygiene/mh-contacts/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "6076870200",
@@ -3770,7 +3768,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 87,
+"misses": 88,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4360,9 +4358,6 @@
 "8453642507",
 "8453643329",
 "8453643858",
-"8454250150",
-"8454260971",
-"8454266351",
 "8454526478",
 "8454928708",
 "8455685473",
@@ -4371,8 +4366,12 @@
 "8457913350",
 "8458317402",
 "8458568172",
+"8459994506",
+"8459994507",
 "8459994530",
 "8459994532",
+"8459994543",
+"8459994550",
 "9142312510",
 "9142312513",
 "9142354173",
@@ -4409,7 +4408,7 @@
 "misses": 0
 },
 "https://healthworkforce.211lifeline.org/detailprint.php?id=7336367": {
-"status": "http 500",
+"status": "ok",
 "facts": {
 "phones": [
 "6073242483",
@@ -4436,7 +4435,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4444,7 +4443,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4498,7 +4497,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 112,
+"misses": 113,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4629,7 +4628,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4834,7 +4833,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 11,
+"misses": 12,
 "first_miss": "2026-11-25",
 "reported": true
 },
@@ -5108,7 +5107,7 @@
 "misses": 0
 },
 "https://new.putnamcountyny.gov/veterans-service-agency": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "8452087800",
@@ -5202,7 +5201,7 @@
 "misses": 0
 },
 "https://nhcwny.org/locations-and-hours/location:northwest/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "7168752904",
@@ -5210,15 +5209,12 @@
 ],
 "times": [
 "10:00am",
-"1pm",
 "4:00pm",
 "4:30pm",
-"6:00am",
 "6:00pm",
 "8:00am",
 "8am",
-"8pm",
-"9am"
+"8pm"
 ]
 },
 "seen": "2026-11-30",
@@ -5790,7 +5786,7 @@
 "misses": 0
 },
 "https://opendatany.com/criminal-justice.php?id=32": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "5852685394",
@@ -5802,10 +5798,10 @@
 "5852689246",
 "5852689370",
 "5852689803",
-"5854372206",
 "5854663737",
 "5855931090",
 "5855935600",
+"5859282544",
 "5859681666",
 "5859732222",
 "6074788448",
@@ -6070,7 +6066,7 @@
 "misses": 0
 },
 "https://senecacountyhealthny.gov/?p=6012": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "3155391920",
@@ -6257,7 +6253,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6268,7 +6264,7 @@
 "times": []
 },
 "seen": "2026-11-30",
-"misses": 37,
+"misses": 38,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6326,7 +6322,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7193,7 +7189,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7201,7 +7197,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7443,7 +7439,7 @@
 "misses": 0
 },
 "https://www.buffalolib.org/locations-hours/central-downtown-buffalo": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "7168420051",
@@ -7459,11 +7455,9 @@
 "10am",
 "11:00am",
 "12:00pm",
-"12:15pm",
 "12:30pm",
 "12pm",
 "1:00pm",
-"1:15pm",
 "1:30pm",
 "2:00pm",
 "2:30pm",
@@ -7487,21 +7481,20 @@
 "8pm",
 "9:00am",
 "9:30am",
-"9am",
-"noon"
+"9am"
 ]
 },
 "seen": "2026-11-30",
 "misses": 0
 },
 "https://www.buffalolib.org/sites/default/files/services/Connections%20Guide%202025-2026%20Booklet.pdf": {
-"status": "error",
+"status": "ok",
 "facts": null,
 "seen": "2026-11-30",
 "misses": 0
 },
 "https://www.buffalolib.org/sites/default/files/users/dcteam/new-releases/2023/Food%20Pantry%20Final.pdf": {
-"status": "error",
+"status": "ok",
 "facts": null,
 "seen": "2026-11-30",
 "misses": 0
@@ -7523,7 +7516,7 @@
 ]
 },
 "seen": "2026-11-30",
-"misses": 24,
+"misses": 25,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -8834,7 +8827,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9473,7 +9466,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9481,7 +9474,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 20,
+"misses": 21,
 "first_miss": "2026-11-20",
 "reported": true
 },
@@ -9512,7 +9505,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9542,7 +9535,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 90,
+"misses": 91,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -9621,7 +9614,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9629,7 +9622,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10003,7 +9996,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10559,7 +10552,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10567,7 +10560,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 75,
+"misses": 76,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10606,7 +10599,6 @@
 "8456764753"
 ],
 "times": [
-"10:45am",
 "10am",
 "11:30am",
 "11am",
@@ -10668,7 +10660,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-11-30",
-"misses": 80,
+"misses": 81,
 "first_miss": "2026-10-21",
 "reported": true
 },
@@ -10692,7 +10684,7 @@
 "misses": 0
 },
 "https://www.upmc.com/services/womens-health/locations/northwest-pa-ny/jamestown/17-sherman-st-suite-2100": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "4126478762",
@@ -11124,10 +11116,10 @@
 "facts": {
 "phones": [],
 "times": [
-"12:01am",
-"5:00pm",
-"5:40pm",
-"8:08pm"
+"2:12pm",
+"2:54pm",
+"3:00pm",
+"9:15am"
 ]
 },
 "seen": "2026-11-30",
@@ -11700,12 +11692,13 @@
 ],
 "times": [
 "10:00am",
+"10:45am",
 "12:00pm",
 "2:00pm",
-"2:01pm",
 "3:00pm",
 "4:00pm",
 "5:00pm",
+"5pm",
 "6:00pm",
 "7:00am",
 "8:00am",
