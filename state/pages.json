@@ -473,7 +473,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -587,7 +587,7 @@
 "misses": 0
 },
 "https://buffalo.com/community/haircuts-for-those-in-need-offers-transformational-trims/article_c5265b8e-6ebb-11ef-8533-2b87ecbd01f2.html": {
-"status": "http 429",
+"status": "ok",
 "facts": {
 "phones": [],
 "times": []
@@ -622,7 +622,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 67,
+"misses": 68,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1287,7 +1287,7 @@
 "misses": 0
 },
 "https://chautauquaworks.com/index.php/chautauqua-works-dunkirk": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "7163669015",
@@ -1303,7 +1303,7 @@
 "misses": 0
 },
 "https://chautauquaworks.com/index.php/chautauqua-works-jamestown": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "7163669015",
@@ -1319,7 +1319,7 @@
 "misses": 0
 },
 "https://chautauquaworks.com/index.php/youth/referrals-to-youth-services": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "7163669015",
@@ -1461,7 +1461,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -1519,7 +1519,7 @@
 "misses": 0
 },
 "https://dental.buffalo.edu/community-outreach/veterans.html": {
-"status": "ok",
+"status": "http 403",
 "facts": {
 "phones": [],
 "times": []
@@ -1528,7 +1528,7 @@
 "misses": 0
 },
 "https://dental.buffalo.edu/patients/general-information.html": {
-"status": "ok",
+"status": "http 403",
 "facts": {
 "phones": [
 "7162260759",
@@ -2451,7 +2451,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2545,7 +2545,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2944,7 +2944,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3405,7 +3405,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3701,7 +3701,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3767,7 +3767,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 90,
+"misses": 91,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4434,7 +4434,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4442,7 +4442,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4496,7 +4496,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 115,
+"misses": 116,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4627,7 +4627,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4832,7 +4832,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 1,
+"misses": 2,
 "first_miss": "2026-12-02",
 "reported": false
 },
@@ -5801,10 +5801,9 @@
 "5854663737",
 "5855931090",
 "5855935600",
-"5859681666",
+"5859282544",
 "5859732222",
 "6073563608",
-"6074788448",
 "6075873992",
 "6075878877"
 ],
@@ -6051,13 +6050,16 @@
 "5185847460"
 ],
 "times": [
-"2:30pm",
+"2:00pm",
+"2pm",
 "3:00pm",
-"3:30pm",
-"3pm",
 "4:00pm",
 "4:30pm",
-"4pm"
+"4:40pm",
+"4:45pm",
+"4:50pm",
+"4pm",
+"5:00pm"
 ]
 },
 "seen": "2026-12-02",
@@ -6251,7 +6253,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6262,7 +6264,7 @@
 "times": []
 },
 "seen": "2026-12-02",
-"misses": 40,
+"misses": 41,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6320,7 +6322,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7195,7 +7197,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7203,7 +7205,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7522,7 +7524,7 @@
 ]
 },
 "seen": "2026-12-02",
-"misses": 27,
+"misses": 28,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -8833,7 +8835,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9262,7 +9264,6 @@
 "3:30pm",
 "4:30pm",
 "5:00pm",
-"6:00pm",
 "6:30pm",
 "7:00pm",
 "7:30pm",
@@ -9473,7 +9474,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9481,7 +9482,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 23,
+"misses": 24,
 "first_miss": "2026-11-20",
 "reported": true
 },
@@ -9512,7 +9513,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9542,7 +9543,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 93,
+"misses": 94,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -9778,11 +9779,10 @@
 "misses": 0
 },
 "https://www.nny360.com/news/publicservicenews/24-7-mental-health-crisis-line-launched-for-jefferson-and-lewis-counties/article_4fedde89-238f-5736-af51-7987f722819f.html": {
-"status": "http 429",
+"status": "ok",
 "facts": {
 "phones": [
 "3154050696",
-"3157757552",
 "3157821012",
 "3157822327"
 ],
@@ -9883,7 +9883,10 @@
 "https://www.oleanny.com/directory/ymca-of-the-twin-tiers": {
 "status": "ok",
 "facts": {
-"phones": [],
+"phones": [
+"7163724433",
+"7163732400"
+],
 "times": []
 },
 "seen": "2026-12-02",
@@ -9996,7 +9999,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10552,7 +10555,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10560,7 +10563,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 78,
+"misses": 79,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10616,7 +10619,6 @@
 "8am",
 "8pm",
 "9:30am",
-"9:45am",
 "noon"
 ]
 },
@@ -10660,12 +10662,12 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-02",
-"misses": 83,
+"misses": 84,
 "first_miss": "2026-10-21",
 "reported": true
 },
 "https://www.upmc.com/locations/hospitals/chautauqua/services/behavioral-health": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "4126478762",
@@ -10684,7 +10686,7 @@
 "misses": 0
 },
 "https://www.upmc.com/services/womens-health/locations/northwest-pa-ny/jamestown/17-sherman-st-suite-2100": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "4126478762",
@@ -11129,10 +11131,10 @@
 "facts": {
 "phones": [],
 "times": [
-"11:39pm",
-"12:01am",
-"12:37am",
-"6:30pm"
+"2:50pm",
+"3:08pm",
+"4:10pm",
+"7:30am"
 ]
 },
 "seen": "2026-12-02",
