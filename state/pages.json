@@ -473,7 +473,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -622,7 +622,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 69,
+"misses": 70,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1446,7 +1446,7 @@
 "misses": 0
 },
 "https://cityharvest.org/food-map/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "6464120600",
@@ -1461,7 +1461,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2451,7 +2451,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2545,7 +2545,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2944,7 +2944,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3405,7 +3405,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3701,7 +3701,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3740,7 +3740,7 @@
 "misses": 0
 },
 "https://gis.tiogacountyny.gov/departments/mental-hygiene/mh-contacts/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "6076870200",
@@ -3767,7 +3767,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 92,
+"misses": 93,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4434,7 +4434,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4442,7 +4442,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4496,7 +4496,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4627,7 +4627,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4832,7 +4832,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 3,
+"misses": 4,
 "first_miss": "2026-12-02",
 "reported": true
 },
@@ -5148,9 +5148,7 @@
 "7168755346"
 ],
 "times": [
-"11am",
 "4:30pm",
-"6:00am",
 "8:30am",
 "8am",
 "8pm"
@@ -5169,10 +5167,8 @@
 "7163323085"
 ],
 "times": [
-"11am",
 "4:00pm",
 "4:30pm",
-"6:00am",
 "6:00pm",
 "8:00am",
 "8am",
@@ -5192,10 +5188,8 @@
 "7163320832"
 ],
 "times": [
-"11am",
 "4:00pm",
 "4:30pm",
-"6:00am",
 "6:00pm",
 "8:00am",
 "8am",
@@ -5214,10 +5208,8 @@
 ],
 "times": [
 "10:00am",
-"11am",
 "4:00pm",
 "4:30pm",
-"6:00am",
 "6:00pm",
 "8:00am",
 "8am",
@@ -5237,9 +5229,7 @@
 "7164278000"
 ],
 "times": [
-"11am",
 "4:30pm",
-"6:00am",
 "8:00am",
 "8:00pm",
 "8am",
@@ -5257,9 +5247,7 @@
 "7166484385"
 ],
 "times": [
-"11am",
 "4:30pm",
-"6:00am",
 "7am",
 "8am",
 "8pm"
@@ -5809,6 +5797,7 @@
 "5852689246",
 "5852689370",
 "5852689803",
+"5854372206",
 "5854663737",
 "5855931090",
 "5855935600",
@@ -5816,7 +5805,6 @@
 "5859732222",
 "6073563608",
 "6074788448",
-"6075873992",
 "6075878877"
 ],
 "times": []
@@ -6265,7 +6253,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6276,7 +6264,7 @@
 "times": []
 },
 "seen": "2026-12-03",
-"misses": 42,
+"misses": 43,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6334,7 +6322,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6871,7 +6859,7 @@
 "misses": 0
 },
 "https://veterans.westchestercountyny.gov/contact-us": {
-"status": "http 403",
+"status": "error",
 "facts": null,
 "seen": "2026-12-03",
 "misses": 0
@@ -7209,7 +7197,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7217,7 +7205,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7536,7 +7524,7 @@
 ]
 },
 "seen": "2026-12-03",
-"misses": 29,
+"misses": 30,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -8847,7 +8835,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9486,7 +9474,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9494,7 +9482,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 25,
+"misses": 26,
 "first_miss": "2026-11-20",
 "reported": true
 },
@@ -9525,7 +9513,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9555,7 +9543,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 95,
+"misses": 96,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -9791,7 +9779,7 @@
 "misses": 0
 },
 "https://www.nny360.com/news/publicservicenews/24-7-mental-health-crisis-line-launched-for-jefferson-and-lewis-counties/article_4fedde89-238f-5736-af51-7987f722819f.html": {
-"status": "ok",
+"status": "http 429",
 "facts": {
 "phones": [
 "3154050696",
@@ -10011,7 +9999,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10567,7 +10555,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10575,7 +10563,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 80,
+"misses": 81,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10674,7 +10662,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-03",
-"misses": 85,
+"misses": 86,
 "first_miss": "2026-10-21",
 "reported": true
 },
@@ -10873,7 +10861,7 @@
 "misses": 0
 },
 "https://www.westchestercountyny.gov/all-press-releases/westchester-county-department-of-community-mental-health-and-st-vincents-hospital-988-suicide-and-crisis-hotline-release-public-service-announcement": {
-"status": "http 403",
+"status": "error",
 "facts": null,
 "seen": "2026-12-03",
 "misses": 0
@@ -11143,10 +11131,10 @@
 "facts": {
 "phones": [],
 "times": [
-"12:01am",
-"3:08pm",
+"12:50pm",
 "4:10pm",
-"6:30am"
+"5:57pm",
+"6:30pm"
 ]
 },
 "seen": "2026-12-03",
@@ -11743,12 +11731,11 @@
 "7168588500"
 ],
 "times": [
-"10:19am",
 "10:24am",
-"10:46am",
 "1:13pm",
 "2:05pm",
-"2:20pm",
+"3:20pm",
+"3:33pm",
 "8am",
 "8pm"
 ]

@@ -1,9 +1,6 @@
-# To check (2026-12-03 07:34 New York time)
+# To check (2026-12-03 22:12 New York time)
 
 Call these places to confirm. When you do, add a correction (see corrections/README.md).
-
-## Web page gone on two different days: may have closed (or the site moved the page)
-- [ ] **The Closet at Arise (girls 11-18)** · no phone · https://mychq.org/?p=37351
 
 ## The phone numbers or hours on these pages changed: call to confirm
 - [ ] **Neighborhood Health Center - Bridgeview** · 716-493-2000 · https://nhcwny.org/contact/ (hours changed)
@@ -15,4 +12,5 @@ Call these places to confirm. When you do, add a correction (see corrections/REA
 - [ ] **Neighborhood Health Center - Southtowns** · 716-648-4345 · https://nhcwny.org/locations-and-hours/location:southtowns/ (hours changed)
 - [ ] **Allegany County Youth Bureau** · 585-268-5394 · https://opendatany.com/criminal-justice.php?id=32 (phone numbers changed)
 - [ ] **Fredonia First Baptist Church Clothes Closet** · no phone · https://www.wpkyonline.com/?p=117239 (hours changed)
+- [ ] **Code Blue Buffalo (cold-weather emergency shelter)** · 211 · https://www4.erie.gov/exec/press/wny-coalition-homeless-announces-code-blue-25-26-season (hours changed)
 
