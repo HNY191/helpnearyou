@@ -473,7 +473,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -605,7 +605,7 @@
 "misses": 0
 },
 "https://cacofniagara.org/service_items/ywca-of-the-niagara-frontier/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "7162789662",
@@ -622,7 +622,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 72,
+"misses": 73,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1461,12 +1461,12 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
 "https://clintoncountyny.gov/node/93": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5185654060",
@@ -2451,7 +2451,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2545,7 +2545,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2944,7 +2944,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3405,7 +3405,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3701,7 +3701,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3767,7 +3767,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 95,
+"misses": 96,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4425,7 +4425,7 @@
 "misses": 0
 },
 "https://herkimercountyny.gov/download/document.php?docid=5867": {
-"status": "error",
+"status": "ok",
 "facts": null,
 "seen": "2026-12-05",
 "misses": 0
@@ -4434,7 +4434,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4442,7 +4442,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4493,12 +4493,10 @@
 "misses": 0
 },
 "https://ineedana.com/clinic/ur-medicine-obstetrics-and-gynecology-recaIFHfE8w2cy0XF/edit": {
-"status": "gone",
+"status": "error",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 120,
-"first_miss": "2026-10-16",
-"reported": true
+"misses": 0
 },
 "https://info.nystateofhealth.ny.gov/NavigatorDirectory": {
 "status": "http 403",
@@ -4627,7 +4625,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4832,7 +4830,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 1,
+"misses": 2,
 "first_miss": "2026-12-05",
 "reported": false
 },
@@ -5800,9 +5798,9 @@
 "5855935600",
 "5859282544",
 "5859681666",
-"6073563608",
 "6074788448",
-"6075873992"
+"6075873992",
+"6075878877"
 ],
 "times": []
 },
@@ -6250,7 +6248,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6261,7 +6259,7 @@
 "times": []
 },
 "seen": "2026-12-05",
-"misses": 45,
+"misses": 46,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6319,7 +6317,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7144,22 +7142,17 @@
 "status": "ok",
 "facts": {
 "phones": [
-"3154352700",
-"3154352985",
 "3155052290",
 "8442451922",
 "8886969211"
 ],
-"times": [
-"4pm",
-"8am"
-]
+"times": []
 },
 "seen": "2026-12-05",
 "misses": 0
 },
 "https://www.211lifeline.org/detailprint.php?id=7335288": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "3152530341"
@@ -7194,7 +7187,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7202,12 +7195,12 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
 "https://www.alleganyco.gov/community-services-2/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "5852687612",
@@ -7226,7 +7219,7 @@
 "misses": 0
 },
 "https://www.alleganyco.gov/departments/office-for-the-aging/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "5852687612",
@@ -7248,7 +7241,7 @@
 "misses": 0
 },
 "https://www.alleganyco.gov/departments/social-services/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "5852687612",
@@ -7273,7 +7266,7 @@
 "misses": 0
 },
 "https://www.alleganyco.gov/health-department/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "5852687612",
@@ -7444,7 +7437,7 @@
 "misses": 0
 },
 "https://www.buffalolib.org/locations-hours/central-downtown-buffalo": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "7168420051",
@@ -7498,13 +7491,13 @@
 "misses": 0
 },
 "https://www.buffalolib.org/sites/default/files/services/Connections%20Guide%202025-2026%20Booklet.pdf": {
-"status": "error",
+"status": "ok",
 "facts": null,
 "seen": "2026-12-05",
 "misses": 0
 },
 "https://www.buffalolib.org/sites/default/files/users/dcteam/new-releases/2023/Food%20Pantry%20Final.pdf": {
-"status": "error",
+"status": "ok",
 "facts": null,
 "seen": "2026-12-05",
 "misses": 0
@@ -7526,7 +7519,7 @@
 ]
 },
 "seen": "2026-12-05",
-"misses": 32,
+"misses": 33,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -7773,7 +7766,7 @@
 "misses": 0
 },
 "https://www.clintoncountyny.gov/aging/snapshots/community-meals": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5185612244",
@@ -8761,7 +8754,7 @@
 "misses": 0
 },
 "https://www.feedmorewny.org/programs-services/find-food/": {
-"status": "http 503",
+"status": "ok",
 "facts": {
 "phones": [
 "7168222002"
@@ -8772,7 +8765,7 @@
 "misses": 0
 },
 "https://www.feedmorewny.org/programs-services/find-food/mobile-food-pantry/": {
-"status": "http 503",
+"status": "ok",
 "facts": {
 "phones": [
 "7168222002"
@@ -8837,7 +8830,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9476,7 +9469,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9484,7 +9477,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 28,
+"misses": 29,
 "first_miss": "2026-11-20",
 "reported": true
 },
@@ -9515,7 +9508,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9545,7 +9538,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 98,
+"misses": 99,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -10001,7 +9994,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10557,7 +10550,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10565,7 +10558,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 83,
+"misses": 84,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10663,7 +10656,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-05",
-"misses": 88,
+"misses": 89,
 "first_miss": "2026-10-21",
 "reported": true
 },
