@@ -473,7 +473,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -605,7 +605,7 @@
 "misses": 0
 },
 "https://cacofniagara.org/service_items/ywca-of-the-niagara-frontier/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "7162789662",
@@ -622,7 +622,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 78,
+"misses": 79,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1461,7 +1461,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2451,7 +2451,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2545,7 +2545,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2944,7 +2944,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3405,7 +3405,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3701,7 +3701,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3740,7 +3740,7 @@
 "misses": 0
 },
 "https://gis.tiogacountyny.gov/departments/mental-hygiene/mh-contacts/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "6076870200",
@@ -3767,7 +3767,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 101,
+"misses": 102,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4434,7 +4434,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4442,7 +4442,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4496,7 +4496,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 5,
+"misses": 6,
 "first_miss": "2026-12-06",
 "reported": true
 },
@@ -4627,7 +4627,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4832,7 +4832,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 7,
+"misses": 8,
 "first_miss": "2026-12-05",
 "reported": true
 },
@@ -5801,10 +5801,10 @@
 "5854663737",
 "5855931090",
 "5855935600",
-"5859282544",
 "5859681666",
 "5859732222",
 "6073563608",
+"6074788448",
 "6075873992",
 "6075878877"
 ],
@@ -6254,7 +6254,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6265,7 +6265,7 @@
 "times": []
 },
 "seen": "2026-12-08",
-"misses": 51,
+"misses": 52,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6323,7 +6323,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7066,7 +7066,7 @@
 "misses": 0
 },
 "https://wgrz.com/article/entertainment/television/programs/daybreak/insidethenewdressforsuccesslocationinnorthbuffalo/71-e1a1d9e3-8614-436d-aff4-87449c691052": {
-"status": "ok",
+"status": "http 403",
 "facts": {
 "phones": [],
 "times": [
@@ -7198,7 +7198,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7206,12 +7206,12 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
 "https://www.alleganyco.gov/community-services-2/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "5852687612",
@@ -7230,7 +7230,7 @@
 "misses": 0
 },
 "https://www.alleganyco.gov/departments/office-for-the-aging/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "5852687612",
@@ -7252,7 +7252,7 @@
 "misses": 0
 },
 "https://www.alleganyco.gov/departments/social-services/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "5852687612",
@@ -7277,7 +7277,7 @@
 "misses": 0
 },
 "https://www.alleganyco.gov/health-department/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "5852687612",
@@ -7448,7 +7448,7 @@
 "misses": 0
 },
 "https://www.buffalolib.org/locations-hours/central-downtown-buffalo": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "7168420051",
@@ -7502,13 +7502,13 @@
 "misses": 0
 },
 "https://www.buffalolib.org/sites/default/files/services/Connections%20Guide%202025-2026%20Booklet.pdf": {
-"status": "error",
+"status": "ok",
 "facts": null,
 "seen": "2026-12-08",
 "misses": 0
 },
 "https://www.buffalolib.org/sites/default/files/users/dcteam/new-releases/2023/Food%20Pantry%20Final.pdf": {
-"status": "error",
+"status": "ok",
 "facts": null,
 "seen": "2026-12-08",
 "misses": 0
@@ -7530,7 +7530,7 @@
 ]
 },
 "seen": "2026-12-08",
-"misses": 38,
+"misses": 39,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -8841,7 +8841,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9196,7 +9196,7 @@
 "7022014302",
 "7135500975",
 "7153843360",
-"7166681188",
+"7166368284",
 "7273143956",
 "7692189413",
 "7867431268",
@@ -9478,7 +9478,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9486,7 +9486,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 34,
+"misses": 35,
 "first_miss": "2026-11-20",
 "reported": true
 },
@@ -9517,7 +9517,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9547,7 +9547,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 104,
+"misses": 105,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -10003,7 +10003,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10559,7 +10559,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10567,7 +10567,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 89,
+"misses": 90,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10578,7 +10578,7 @@
 "misses": 0
 },
 "https://www.the-reporter.net/stories/food-assistance-resources,71750": {
-"status": "http 403",
+"status": "ok",
 "facts": {
 "phones": [
 "6072144055",
@@ -10666,7 +10666,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-08",
-"misses": 94,
+"misses": 95,
 "first_miss": "2026-10-21",
 "reported": true
 },
@@ -10871,7 +10871,7 @@
 "misses": 0
 },
 "https://www.wgrz.com/article/news/local/code-blue-shelters-open-thursday-night-in-buffalo-and-southern-erie-county/71-cc3fc3b6-19a4-4c8e-be14-fb24cc324c44": {
-"status": "ok",
+"status": "http 403",
 "facts": {
 "phones": [
 "7162402220"
@@ -11135,10 +11135,10 @@
 "facts": {
 "phones": [],
 "times": [
-"12:01am",
-"6:30am",
-"7:46pm",
-"8:25pm"
+"11:41am",
+"12:40pm",
+"3:14pm",
+"6:30am"
 ]
 },
 "seen": "2026-12-08",
@@ -11737,8 +11737,8 @@
 "times": [
 "10:24am",
 "12:40pm",
+"1:16pm",
 "2:31pm",
-"3:20pm",
 "3:33pm",
 "8am",
 "8pm"
