@@ -473,7 +473,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -605,7 +605,7 @@
 "misses": 0
 },
 "https://cacofniagara.org/service_items/ywca-of-the-niagara-frontier/": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162789662",
@@ -622,7 +622,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 80,
+"misses": 81,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1337,8 +1337,14 @@
 "https://chcb.net/locations/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"7169869199"
+],
+"times": [
+"5pm",
+"8am",
+"8pm"
+]
 },
 "seen": "2026-12-09",
 "misses": 0
@@ -1455,12 +1461,12 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
 "https://clintoncountyny.gov/node/93": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5185654060",
@@ -2445,7 +2451,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2539,7 +2545,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2938,7 +2944,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3399,7 +3405,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3695,7 +3701,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3761,7 +3767,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 103,
+"misses": 104,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4428,7 +4434,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4436,7 +4442,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4490,7 +4496,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 7,
+"misses": 8,
 "first_miss": "2026-12-06",
 "reported": true
 },
@@ -4621,7 +4627,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4826,7 +4832,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 9,
+"misses": 10,
 "first_miss": "2026-12-05",
 "reported": true
 },
@@ -5792,12 +5798,11 @@
 "5852689370",
 "5852689803",
 "5854372206",
+"5854663737",
 "5855931090",
 "5855935600",
-"5859282544",
 "5859681666",
 "5859732222",
-"6073563608",
 "6074788448",
 "6075873992",
 "6075878877"
@@ -6050,11 +6055,7 @@
 "3:00pm",
 "4:00pm",
 "4:30pm",
-"4:40pm",
-"4:45pm",
-"4:50pm",
-"4pm",
-"5:00pm"
+"4pm"
 ]
 },
 "seen": "2026-12-09",
@@ -6248,7 +6249,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6259,7 +6260,7 @@
 "times": []
 },
 "seen": "2026-12-09",
-"misses": 53,
+"misses": 54,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6317,7 +6318,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6898,7 +6899,7 @@
 "misses": 0
 },
 "https://wellnow.com/urgent-care-centers/new-york/jamestown/15-s-main-street-14701/occupational-medicine": {
-"status": "ok",
+"status": "http 403",
 "facts": {
 "phones": [
 "7162701685",
@@ -7188,7 +7189,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7196,15 +7197,25 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
 "https://www.alleganyco.gov/community-services-2/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"5852687612",
+"5855931991",
+"5855937104",
+"8884483367"
+],
+"times": [
+"4:00pm",
+"4:30pm",
+"7:00pm",
+"8:30am"
+]
 },
 "seen": "2026-12-09",
 "misses": 0
@@ -7212,8 +7223,21 @@
 "https://www.alleganyco.gov/departments/office-for-the-aging/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"5852687612",
+"5852689390",
+"5855932533",
+"8002733900",
+"8662689390"
+],
+"times": [
+"1:00pm",
+"1:30pm",
+"2:30pm",
+"3:00pm",
+"4:00pm",
+"8:00am"
+]
 },
 "seen": "2026-12-09",
 "misses": 0
@@ -7221,8 +7245,24 @@
 "https://www.alleganyco.gov/departments/social-services/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"5852687612",
+"5852689316",
+"5852689319",
+"5852689415",
+"5852689422",
+"5852689479",
+"5852689622",
+"8003423720",
+"8003462211",
+"8776298104",
+"8882084485"
+],
+"times": [
+"10:00am",
+"4:00pm",
+"8:30am"
+]
 },
 "seen": "2026-12-09",
 "misses": 0
@@ -7230,8 +7270,15 @@
 "https://www.alleganyco.gov/health-department/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"5852687612",
+"5852689250",
+"5852689264"
+],
+"times": [
+"4:00pm",
+"8:30am"
+]
 },
 "seen": "2026-12-09",
 "misses": 0
@@ -7474,7 +7521,7 @@
 ]
 },
 "seen": "2026-12-09",
-"misses": 40,
+"misses": 41,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -7721,7 +7768,7 @@
 "misses": 0
 },
 "https://www.clintoncountyny.gov/aging/snapshots/community-meals": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5185612244",
@@ -7761,7 +7808,7 @@
 "misses": 0
 },
 "https://www.cnyhealth.com/?p=12910": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "3152531208",
@@ -8785,7 +8832,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9207,11 +9254,10 @@
 "facts": {
 "phones": [],
 "times": [
-"1:00pm",
-"2:30pm",
 "3:30pm",
 "4:30pm",
 "5:00pm",
+"6:00pm",
 "6:30pm",
 "7:00pm",
 "7:30pm",
@@ -9422,7 +9468,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9430,7 +9476,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 36,
+"misses": 37,
 "first_miss": "2026-11-20",
 "reported": true
 },
@@ -9461,7 +9507,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9491,7 +9537,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 106,
+"misses": 107,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -9947,7 +9993,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10503,7 +10549,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10511,7 +10557,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 91,
+"misses": 92,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10610,12 +10656,12 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-09",
-"misses": 96,
+"misses": 97,
 "first_miss": "2026-10-21",
 "reported": true
 },
 "https://www.upmc.com/locations/hospitals/chautauqua/services/behavioral-health": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "4126478762",
@@ -11079,10 +11125,8 @@
 "facts": {
 "phones": [],
 "times": [
-"12:01am",
-"1:19am",
-"2:27am",
-"7:00am"
+"4:30pm",
+"5:16pm"
 ]
 },
 "seen": "2026-12-09",
@@ -11655,7 +11699,7 @@
 ],
 "times": [
 "10:00am",
-"10:45am",
+"10:39am",
 "12:00pm",
 "2:00pm",
 "3:00pm",
