@@ -465,7 +465,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -579,7 +579,7 @@
 "misses": 0
 },
 "https://buffalo.com/community/haircuts-for-those-in-need-offers-transformational-trims/article_c5265b8e-6ebb-11ef-8533-2b87ecbd01f2.html": {
-"status": "http 429",
+"status": "ok",
 "facts": {
 "phones": [],
 "times": []
@@ -614,7 +614,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 82,
+"misses": 83,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1453,7 +1453,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2443,7 +2443,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2537,7 +2537,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2936,7 +2936,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3397,7 +3397,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3693,7 +3693,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3759,7 +3759,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 105,
+"misses": 106,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4426,7 +4426,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4434,7 +4434,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4488,7 +4488,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 9,
+"misses": 10,
 "first_miss": "2026-12-06",
 "reported": true
 },
@@ -4619,7 +4619,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4824,7 +4824,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 11,
+"misses": 12,
 "first_miss": "2026-12-05",
 "reported": true
 },
@@ -5794,8 +5794,8 @@
 "5855935600",
 "5859282544",
 "5859681666",
-"5859732222",
 "6073563608",
+"6074788448",
 "6075873992",
 "6075878877"
 ],
@@ -6024,16 +6024,20 @@
 "misses": 0
 },
 "https://rocklandcountyny.gov/departments/mental-health": {
-"status": "http 403",
+"status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 0
+"misses": 1,
+"first_miss": "2026-12-10",
+"reported": false
 },
 "https://rocklandcountyny.gov/departments/veterans-service-agency": {
-"status": "http 403",
+"status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 0
+"misses": 1,
+"first_miss": "2026-12-10",
+"reported": false
 },
 "https://saratogacountyny.gov/departments/health/": {
 "status": "ok",
@@ -6047,7 +6051,8 @@
 "3:00pm",
 "4:00pm",
 "4:30pm",
-"4pm"
+"4pm",
+"5:00pm"
 ]
 },
 "seen": "2026-12-10",
@@ -6241,7 +6246,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6252,7 +6257,7 @@
 "times": []
 },
 "seen": "2026-12-10",
-"misses": 55,
+"misses": 56,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6310,7 +6315,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6847,7 +6852,7 @@
 "misses": 0
 },
 "https://veterans.westchestercountyny.gov/contact-us": {
-"status": "error",
+"status": "http 403",
 "facts": null,
 "seen": "2026-12-10",
 "misses": 0
@@ -6859,7 +6864,7 @@
 "misses": 0
 },
 "https://villageofdelhiny.gov/index.php/service/find-emergency-food-pantry": {
-"status": "ok",
+"status": "http 503",
 "facts": {
 "phones": [
 "6077461665",
@@ -7119,10 +7124,14 @@
 "status": "ok",
 "facts": {
 "phones": [
+"3153768202",
 "8442451922",
 "8886969211"
 ],
-"times": []
+"times": [
+"3pm",
+"9am"
+]
 },
 "seen": "2026-12-10",
 "misses": 0
@@ -7131,11 +7140,16 @@
 "status": "ok",
 "facts": {
 "phones": [
+"3154352700",
+"3154352985",
 "3155052290",
 "8442451922",
 "8886969211"
 ],
-"times": []
+"times": [
+"4pm",
+"8am"
+]
 },
 "seen": "2026-12-10",
 "misses": 0
@@ -7176,7 +7190,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7184,7 +7198,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7426,7 +7440,7 @@
 "misses": 0
 },
 "https://www.buffalolib.org/locations-hours/central-downtown-buffalo": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7168420051",
@@ -7480,13 +7494,13 @@
 "misses": 0
 },
 "https://www.buffalolib.org/sites/default/files/services/Connections%20Guide%202025-2026%20Booklet.pdf": {
-"status": "ok",
+"status": "error",
 "facts": null,
 "seen": "2026-12-10",
 "misses": 0
 },
 "https://www.buffalolib.org/sites/default/files/users/dcteam/new-releases/2023/Food%20Pantry%20Final.pdf": {
-"status": "ok",
+"status": "error",
 "facts": null,
 "seen": "2026-12-10",
 "misses": 0
@@ -7508,7 +7522,7 @@
 ]
 },
 "seen": "2026-12-10",
-"misses": 42,
+"misses": 43,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -8819,7 +8833,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9244,6 +9258,7 @@
 "3:30pm",
 "4:30pm",
 "5:00pm",
+"5:30pm",
 "6:00pm",
 "6:30pm",
 "7:00pm",
@@ -9455,7 +9470,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9463,7 +9478,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 38,
+"misses": 39,
 "first_miss": "2026-11-20",
 "reported": true
 },
@@ -9494,7 +9509,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9524,12 +9539,12 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 108,
+"misses": 109,
 "first_miss": "2026-10-17",
 "reported": true
 },
 "https://www.nassaucountyny.gov/1700/Crisis-Hotline-Services": {
-"status": "ok",
+"status": "http 502",
 "facts": {
 "phones": [
 "5162277076"
@@ -9543,7 +9558,7 @@
 "misses": 0
 },
 "https://www.nassaucountyny.gov/1895/Social-Services": {
-"status": "ok",
+"status": "http 502",
 "facts": {
 "phones": [
 "5162278519",
@@ -9561,7 +9576,7 @@
 "misses": 0
 },
 "https://www.nassaucountyny.gov/3024/Frequently-Asked-Questions": {
-"status": "ok",
+"status": "http 502",
 "facts": {
 "phones": [
 "5162279697",
@@ -9747,7 +9762,6 @@
 "10:00am",
 "12:00pm",
 "1:00pm",
-"2:00pm",
 "4:00pm",
 "6:00pm",
 "7:00pm",
@@ -9983,7 +9997,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10352,10 +10366,12 @@
 "misses": 0
 },
 "https://www.rocklandcountyny.gov/departments/mental-health/contact-mental-health-department": {
-"status": "http 403",
+"status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 0
+"misses": 1,
+"first_miss": "2026-12-10",
+"reported": false
 },
 "https://www.salamancany.gov/public-transportation.html": {
 "status": "ok",
@@ -10539,7 +10555,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10547,7 +10563,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 93,
+"misses": 94,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10558,7 +10574,7 @@
 "misses": 0
 },
 "https://www.the-reporter.net/stories/food-assistance-resources,71750": {
-"status": "ok",
+"status": "http 403",
 "facts": {
 "phones": [
 "6072144055",
@@ -10646,7 +10662,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-10",
-"misses": 98,
+"misses": 99,
 "first_miss": "2026-10-21",
 "reported": true
 },
@@ -10670,7 +10686,7 @@
 "misses": 0
 },
 "https://www.upmc.com/services/womens-health/locations/northwest-pa-ny/jamestown/17-sherman-st-suite-2100": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "4126478762",
@@ -10845,7 +10861,7 @@
 "misses": 0
 },
 "https://www.westchestercountyny.gov/all-press-releases/westchester-county-department-of-community-mental-health-and-st-vincents-hospital-988-suicide-and-crisis-hotline-release-public-service-announcement": {
-"status": "error",
+"status": "http 403",
 "facts": null,
 "seen": "2026-12-10",
 "misses": 0
@@ -11115,10 +11131,10 @@
 "facts": {
 "phones": [],
 "times": [
-"6:35am",
-"7:04am",
-"7:30am",
-"8:09am"
+"11:02am",
+"5:00pm",
+"8:09am",
+"8:10pm"
 ]
 },
 "seen": "2026-12-10",
