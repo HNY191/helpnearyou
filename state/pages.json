@@ -477,7 +477,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -626,7 +626,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 84,
+"misses": 85,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1341,14 +1341,8 @@
 "https://chcb.net/locations/": {
 "status": "ok",
 "facts": {
-"phones": [
-"7169869199"
-],
-"times": [
-"5pm",
-"8am",
-"8pm"
-]
+"phones": [],
+"times": []
 },
 "seen": "2026-12-11",
 "misses": 0
@@ -1465,7 +1459,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2455,7 +2449,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2549,7 +2543,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2948,7 +2942,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3409,7 +3403,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3705,7 +3699,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3771,7 +3765,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 107,
+"misses": 108,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4438,7 +4432,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4446,7 +4440,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4500,7 +4494,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 11,
+"misses": 12,
 "first_miss": "2026-12-06",
 "reported": true
 },
@@ -4631,7 +4625,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4836,7 +4830,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 13,
+"misses": 14,
 "first_miss": "2026-12-05",
 "reported": true
 },
@@ -5802,14 +5796,15 @@
 "5852689370",
 "5852689803",
 "5854372206",
+"5854663737",
 "5855931090",
 "5855935600",
-"5859282544",
 "5859681666",
 "5859732222",
 "6073563608",
 "6074788448",
-"6075873992"
+"6075873992",
+"6075878877"
 ],
 "times": []
 },
@@ -6254,7 +6249,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6265,7 +6260,7 @@
 "times": []
 },
 "seen": "2026-12-11",
-"misses": 57,
+"misses": 58,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6323,7 +6318,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7198,7 +7193,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7206,25 +7201,15 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
 "https://www.alleganyco.gov/community-services-2/": {
 "status": "ok",
 "facts": {
-"phones": [
-"5852687612",
-"5855931991",
-"5855937104",
-"8884483367"
-],
-"times": [
-"4:00pm",
-"4:30pm",
-"7:00pm",
-"8:30am"
-]
+"phones": [],
+"times": []
 },
 "seen": "2026-12-11",
 "misses": 0
@@ -7232,21 +7217,8 @@
 "https://www.alleganyco.gov/departments/office-for-the-aging/": {
 "status": "ok",
 "facts": {
-"phones": [
-"5852687612",
-"5852689390",
-"5855932533",
-"8002733900",
-"8662689390"
-],
-"times": [
-"1:00pm",
-"1:30pm",
-"2:30pm",
-"3:00pm",
-"4:00pm",
-"8:00am"
-]
+"phones": [],
+"times": []
 },
 "seen": "2026-12-11",
 "misses": 0
@@ -7254,24 +7226,8 @@
 "https://www.alleganyco.gov/departments/social-services/": {
 "status": "ok",
 "facts": {
-"phones": [
-"5852687612",
-"5852689316",
-"5852689319",
-"5852689415",
-"5852689422",
-"5852689479",
-"5852689622",
-"8003423720",
-"8003462211",
-"8776298104",
-"8882084485"
-],
-"times": [
-"10:00am",
-"4:00pm",
-"8:30am"
-]
+"phones": [],
+"times": []
 },
 "seen": "2026-12-11",
 "misses": 0
@@ -7279,15 +7235,8 @@
 "https://www.alleganyco.gov/health-department/": {
 "status": "ok",
 "facts": {
-"phones": [
-"5852687612",
-"5852689250",
-"5852689264"
-],
-"times": [
-"4:00pm",
-"8:30am"
-]
+"phones": [],
+"times": []
 },
 "seen": "2026-12-11",
 "misses": 0
@@ -7533,7 +7482,7 @@
 ]
 },
 "seen": "2026-12-11",
-"misses": 44,
+"misses": 45,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -8844,7 +8793,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9176,10 +9125,10 @@
 "3193372111",
 "3658804688",
 "4062247472",
+"4134191585",
 "4135823532",
 "4349630669",
 "4438538445",
-"4699787710",
 "5014875244",
 "5024394940",
 "5036100692",
@@ -9195,6 +9144,7 @@
 "6142598130",
 "6143007811",
 "6164598386",
+"6183006017",
 "6575494556",
 "7022014302",
 "7135500975",
@@ -9481,7 +9431,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9489,7 +9439,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 40,
+"misses": 41,
 "first_miss": "2026-11-20",
 "reported": true
 },
@@ -9520,7 +9470,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9550,7 +9500,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 110,
+"misses": 111,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -10010,7 +9960,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10566,7 +10516,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10574,7 +10524,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 95,
+"misses": 96,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10673,12 +10623,12 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-11",
-"misses": 100,
+"misses": 101,
 "first_miss": "2026-10-21",
 "reported": true
 },
 "https://www.upmc.com/locations/hospitals/chautauqua/services/behavioral-health": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "4126478762",
@@ -10697,7 +10647,7 @@
 "misses": 0
 },
 "https://www.upmc.com/services/womens-health/locations/northwest-pa-ny/jamestown/17-sherman-st-suite-2100": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "4126478762",
@@ -11142,10 +11092,10 @@
 "facts": {
 "phones": [],
 "times": [
-"11:00am",
-"7:00am",
-"8:40am",
-"9:43am"
+"1:51pm",
+"3:24pm",
+"4:18pm",
+"5:30pm"
 ]
 },
 "seen": "2026-12-11",
