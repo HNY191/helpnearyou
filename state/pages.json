@@ -477,7 +477,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -591,7 +591,7 @@
 "misses": 0
 },
 "https://buffalo.com/community/haircuts-for-those-in-need-offers-transformational-trims/article_c5265b8e-6ebb-11ef-8533-2b87ecbd01f2.html": {
-"status": "http 429",
+"status": "ok",
 "facts": {
 "phones": [],
 "times": []
@@ -626,7 +626,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 86,
+"misses": 87,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1465,7 +1465,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2455,7 +2455,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2549,7 +2549,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2948,7 +2948,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3284,7 +3284,7 @@
 "misses": 0
 },
 "https://discoverniagara.org/discover/nfpl": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162864894",
@@ -3409,7 +3409,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3705,7 +3705,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3771,7 +3771,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 109,
+"misses": 110,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4438,7 +4438,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4446,7 +4446,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4500,7 +4500,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 13,
+"misses": 14,
 "first_miss": "2026-12-06",
 "reported": true
 },
@@ -4631,7 +4631,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4836,7 +4836,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 15,
+"misses": 16,
 "first_miss": "2026-12-05",
 "reported": true
 },
@@ -5798,11 +5798,12 @@
 "5852689246",
 "5852689370",
 "5852689803",
-"5854372206",
 "5854663737",
 "5855931090",
 "5855935600",
+"5859282544",
 "5859681666",
+"5859732222",
 "6073563608",
 "6074788448",
 "6075873992",
@@ -5897,7 +5898,7 @@
 "misses": 0
 },
 "https://prendergastlibrary.org/?p=5144": {
-"status": "http 522",
+"status": "http 400",
 "facts": null,
 "seen": "2026-12-12",
 "misses": 0
@@ -6251,7 +6252,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6262,7 +6263,7 @@
 "times": []
 },
 "seen": "2026-12-12",
-"misses": 59,
+"misses": 60,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6320,7 +6321,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7195,7 +7196,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7203,7 +7204,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7530,7 +7531,7 @@
 ]
 },
 "seen": "2026-12-12",
-"misses": 46,
+"misses": 47,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -7759,10 +7760,12 @@
 "misses": 0
 },
 "https://www.chnnyc.org/wp-content/uploads/2024/10/Abortion-Resources-in-New-York-City-10.9.24.pdf": {
-"status": "ok",
+"status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 0
+"misses": 1,
+"first_miss": "2026-12-12",
+"reported": false
 },
 "https://www.chsbuffalo.org/services/nurse-family-partnership": {
 "status": "ok",
@@ -8841,7 +8844,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9260,7 +9263,7 @@
 "misses": 0
 },
 "https://www.jamestownny.gov/city-clerk/birth-death-and-marriage-records": {
-"status": "http 503",
+"status": "ok",
 "facts": {
 "phones": [],
 "times": [
@@ -9479,7 +9482,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9487,7 +9490,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 42,
+"misses": 43,
 "first_miss": "2026-11-20",
 "reported": true
 },
@@ -9518,7 +9521,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9548,7 +9551,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 112,
+"misses": 113,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -9784,7 +9787,7 @@
 "misses": 0
 },
 "https://www.nny360.com/news/publicservicenews/24-7-mental-health-crisis-line-launched-for-jefferson-and-lewis-counties/article_4fedde89-238f-5736-af51-7987f722819f.html": {
-"status": "http 429",
+"status": "ok",
 "facts": {
 "phones": [
 "3154050696",
@@ -10008,7 +10011,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10564,7 +10567,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 141,
+"misses": 142,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10572,7 +10575,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 97,
+"misses": 98,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10671,7 +10674,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-12",
-"misses": 102,
+"misses": 103,
 "first_miss": "2026-10-21",
 "reported": true
 },
@@ -11140,10 +11143,10 @@
 "facts": {
 "phones": [],
 "times": [
-"11:12pm",
-"11:30pm",
-"12:01am",
-"12:24am"
+"12:24am",
+"2:32pm",
+"4:28pm",
+"5:02pm"
 ]
 },
 "seen": "2026-12-12",
