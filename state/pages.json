@@ -477,7 +477,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -591,7 +591,7 @@
 "misses": 0
 },
 "https://buffalo.com/community/haircuts-for-those-in-need-offers-transformational-trims/article_c5265b8e-6ebb-11ef-8533-2b87ecbd01f2.html": {
-"status": "ok",
+"status": "http 429",
 "facts": {
 "phones": [],
 "times": []
@@ -626,7 +626,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 88,
+"misses": 89,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1465,7 +1465,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2455,7 +2455,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2549,7 +2549,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2948,7 +2948,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3409,7 +3409,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3705,7 +3705,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3744,7 +3744,7 @@
 "misses": 0
 },
 "https://gis.tiogacountyny.gov/departments/mental-hygiene/mh-contacts/": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "6076870200",
@@ -3771,7 +3771,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 111,
+"misses": 112,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4438,7 +4438,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4446,7 +4446,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4500,7 +4500,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 15,
+"misses": 16,
 "first_miss": "2026-12-06",
 "reported": true
 },
@@ -4631,7 +4631,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4836,7 +4836,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 17,
+"misses": 18,
 "first_miss": "2026-12-05",
 "reported": true
 },
@@ -5800,10 +5800,9 @@
 "5852689803",
 "5854372206",
 "5854663737",
-"5855931090",
 "5855935600",
 "5859282544",
-"5859681666",
+"5859732222",
 "6073563608",
 "6074788448",
 "6075873992",
@@ -6252,7 +6251,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6263,7 +6262,7 @@
 "times": []
 },
 "seen": "2026-12-13",
-"misses": 61,
+"misses": 62,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6321,7 +6320,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6870,7 +6869,7 @@
 "misses": 0
 },
 "https://villageofdelhiny.gov/index.php/service/find-emergency-food-pantry": {
-"status": "http 503",
+"status": "ok",
 "facts": {
 "phones": [
 "6077461665",
@@ -7130,14 +7129,10 @@
 "status": "ok",
 "facts": {
 "phones": [
-"3153768202",
 "8442451922",
 "8886969211"
 ],
-"times": [
-"3pm",
-"9am"
-]
+"times": []
 },
 "seen": "2026-12-13",
 "misses": 0
@@ -7196,7 +7191,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7204,7 +7199,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7449,7 +7444,7 @@
 "misses": 0
 },
 "https://www.buffalolib.org/locations-hours/central-downtown-buffalo": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7168420051",
@@ -7503,13 +7498,13 @@
 "misses": 0
 },
 "https://www.buffalolib.org/sites/default/files/services/Connections%20Guide%202025-2026%20Booklet.pdf": {
-"status": "ok",
+"status": "error",
 "facts": null,
 "seen": "2026-12-13",
 "misses": 0
 },
 "https://www.buffalolib.org/sites/default/files/users/dcteam/new-releases/2023/Food%20Pantry%20Final.pdf": {
-"status": "ok",
+"status": "error",
 "facts": null,
 "seen": "2026-12-13",
 "misses": 0
@@ -7531,7 +7526,7 @@
 ]
 },
 "seen": "2026-12-13",
-"misses": 48,
+"misses": 49,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -7760,12 +7755,10 @@
 "misses": 0
 },
 "https://www.chnnyc.org/wp-content/uploads/2024/10/Abortion-Resources-in-New-York-City-10.9.24.pdf": {
-"status": "gone",
+"status": "http 522",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 2,
-"first_miss": "2026-12-12",
-"reported": true
+"misses": 0
 },
 "https://www.chsbuffalo.org/services/nurse-family-partnership": {
 "status": "ok",
@@ -7820,7 +7813,7 @@
 "misses": 0
 },
 "https://www.cnyhealth.com/?p=12910": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "3152531208",
@@ -8844,7 +8837,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9482,7 +9475,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9490,7 +9483,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 44,
+"misses": 45,
 "first_miss": "2026-11-20",
 "reported": true
 },
@@ -9521,7 +9514,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9551,7 +9544,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 114,
+"misses": 115,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -9787,7 +9780,7 @@
 "misses": 0
 },
 "https://www.nny360.com/news/publicservicenews/24-7-mental-health-crisis-line-launched-for-jefferson-and-lewis-counties/article_4fedde89-238f-5736-af51-7987f722819f.html": {
-"status": "ok",
+"status": "http 429",
 "facts": {
 "phones": [
 "3154050696",
@@ -10011,7 +10004,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10567,7 +10560,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 143,
+"misses": 144,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10575,7 +10568,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 99,
+"misses": 100,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10586,7 +10579,7 @@
 "misses": 0
 },
 "https://www.the-reporter.net/stories/food-assistance-resources,71750": {
-"status": "ok",
+"status": "http 403",
 "facts": {
 "phones": [
 "6072144055",
@@ -10674,7 +10667,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-13",
-"misses": 104,
+"misses": 105,
 "first_miss": "2026-10-21",
 "reported": true
 },
@@ -11143,10 +11136,10 @@
 "facts": {
 "phones": [],
 "times": [
-"10:28pm",
-"5:02pm",
-"8:17pm",
-"8:20pm"
+"2:20pm",
+"2:22pm",
+"3:00pm",
+"4:00pm"
 ]
 },
 "seen": "2026-12-13",
