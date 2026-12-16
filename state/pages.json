@@ -477,7 +477,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -591,7 +591,7 @@
 "misses": 0
 },
 "https://buffalo.com/community/haircuts-for-those-in-need-offers-transformational-trims/article_c5265b8e-6ebb-11ef-8533-2b87ecbd01f2.html": {
-"status": "http 429",
+"status": "ok",
 "facts": {
 "phones": [],
 "times": []
@@ -626,7 +626,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 92,
+"misses": 93,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1465,7 +1465,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2455,7 +2455,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2549,7 +2549,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2948,7 +2948,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3409,7 +3409,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3705,7 +3705,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3771,7 +3771,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 115,
+"misses": 116,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4438,7 +4438,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4446,7 +4446,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4500,7 +4500,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 19,
+"misses": 20,
 "first_miss": "2026-12-06",
 "reported": true
 },
@@ -4631,7 +4631,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4836,7 +4836,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 21,
+"misses": 22,
 "first_miss": "2026-12-05",
 "reported": true
 },
@@ -5824,10 +5824,10 @@
 "5855931090",
 "5855935600",
 "5859282544",
-"5859681666",
 "5859732222",
-"6073563608",
-"6074788448"
+"6074788448",
+"6075873992",
+"6075878877"
 ],
 "times": []
 },
@@ -6271,7 +6271,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6282,7 +6282,7 @@
 "times": []
 },
 "seen": "2026-12-15",
-"misses": 65,
+"misses": 66,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6340,7 +6340,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7215,7 +7215,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7223,7 +7223,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7545,7 +7545,7 @@
 ]
 },
 "seen": "2026-12-15",
-"misses": 52,
+"misses": 53,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -8856,7 +8856,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9495,7 +9495,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9503,7 +9503,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 48,
+"misses": 49,
 "first_miss": "2026-11-20",
 "reported": true
 },
@@ -9534,7 +9534,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9564,7 +9564,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 118,
+"misses": 119,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -9788,8 +9788,6 @@
 "12:00pm",
 "1:00pm",
 "4:00pm",
-"6:00pm",
-"7:00pm",
 "8:30am",
 "9:00am"
 ]
@@ -10022,7 +10020,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10578,7 +10576,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10586,7 +10584,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 103,
+"misses": 104,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10684,7 +10682,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-15",
-"misses": 108,
+"misses": 109,
 "first_miss": "2026-10-21",
 "reported": true
 },
@@ -11153,9 +11151,9 @@
 "facts": {
 "phones": [],
 "times": [
-"7:00am",
-"7:30am",
-"8:00am",
+"4:16pm",
+"4:32pm",
+"5:30pm",
 "9:32am"
 ]
 },
