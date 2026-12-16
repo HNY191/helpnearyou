@@ -477,7 +477,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -626,7 +626,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 94,
+"misses": 95,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1354,7 +1354,7 @@
 "misses": 0
 },
 "https://chemungcountyny.gov/Directory.aspx?did=61": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "6077372028",
@@ -1465,7 +1465,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2455,7 +2455,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2549,7 +2549,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2948,7 +2948,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3409,7 +3409,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3534,7 +3534,7 @@
 "misses": 0
 },
 "https://foodbankcny.org/contact/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "3154349629",
@@ -3705,7 +3705,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3744,7 +3744,7 @@
 "misses": 0
 },
 "https://gis.tiogacountyny.gov/departments/mental-hygiene/mh-contacts/": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "6076870200",
@@ -3771,7 +3771,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4438,7 +4438,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4446,7 +4446,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4500,7 +4500,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 21,
+"misses": 22,
 "first_miss": "2026-12-06",
 "reported": true
 },
@@ -4631,7 +4631,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4645,7 +4645,7 @@
 "misses": 0
 },
 "https://livingstoncountyny.gov/index.aspx?NID=152": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "5852437000",
@@ -4836,7 +4836,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 23,
+"misses": 24,
 "first_miss": "2026-12-05",
 "reported": true
 },
@@ -5153,6 +5153,7 @@
 ],
 "times": [
 "11:00am",
+"12:00pm",
 "12:30pm",
 "4:30pm",
 "6:00am",
@@ -5175,6 +5176,7 @@
 ],
 "times": [
 "11:00am",
+"12:00pm",
 "12:30pm",
 "4:00pm",
 "4:30pm",
@@ -5199,6 +5201,7 @@
 ],
 "times": [
 "11:00am",
+"12:00pm",
 "12:30pm",
 "4:00pm",
 "4:30pm",
@@ -5222,6 +5225,7 @@
 "times": [
 "10:00am",
 "11:00am",
+"12:00pm",
 "12:30pm",
 "4:00pm",
 "4:30pm",
@@ -5246,6 +5250,7 @@
 ],
 "times": [
 "11:00am",
+"12:00pm",
 "12:30pm",
 "4:30pm",
 "6:00am",
@@ -5267,6 +5272,7 @@
 ],
 "times": [
 "11:00am",
+"12:00pm",
 "12:30pm",
 "4:30pm",
 "6:00am",
@@ -5820,9 +5826,9 @@
 "5852689370",
 "5852689803",
 "5854372206",
-"5854663737",
 "5855931090",
 "5855935600",
+"5859282544",
 "5859681666",
 "5859732222",
 "6073563608",
@@ -6143,7 +6149,7 @@
 "misses": 0
 },
 "https://steubencountyny.gov/Directory.aspx?DID=19": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "6073242483",
@@ -6166,7 +6172,7 @@
 "misses": 0
 },
 "https://steubencountyny.gov/Directory.aspx?DID=43": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "6076642166",
@@ -6271,7 +6277,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6282,7 +6288,7 @@
 "times": []
 },
 "seen": "2026-12-16",
-"misses": 67,
+"misses": 68,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6340,7 +6346,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7149,14 +7155,10 @@
 "status": "ok",
 "facts": {
 "phones": [
-"3153768202",
 "8442451922",
 "8886969211"
 ],
-"times": [
-"3pm",
-"9am"
-]
+"times": []
 },
 "seen": "2026-12-16",
 "misses": 0
@@ -7215,7 +7217,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7223,7 +7225,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7468,7 +7470,7 @@
 "misses": 0
 },
 "https://www.buffalolib.org/locations-hours/central-downtown-buffalo": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "7168420051",
@@ -7517,13 +7519,13 @@
 "misses": 0
 },
 "https://www.buffalolib.org/sites/default/files/services/Connections%20Guide%202025-2026%20Booklet.pdf": {
-"status": "error",
+"status": "ok",
 "facts": null,
 "seen": "2026-12-16",
 "misses": 0
 },
 "https://www.buffalolib.org/sites/default/files/users/dcteam/new-releases/2023/Food%20Pantry%20Final.pdf": {
-"status": "error",
+"status": "ok",
 "facts": null,
 "seen": "2026-12-16",
 "misses": 0
@@ -7545,7 +7547,7 @@
 ]
 },
 "seen": "2026-12-16",
-"misses": 54,
+"misses": 55,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -8856,7 +8858,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9495,15 +9497,17 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
 "https://www.livingstoncountyny.gov/DocumentCenter/View/14777": {
-"status": "error",
+"status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 0
+"misses": 1,
+"first_miss": "2026-12-16",
+"reported": false
 },
 "https://www.madisoncounty.ny.gov/2575/Helplines-Hotlines": {
 "status": "ok",
@@ -9532,7 +9536,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9562,7 +9566,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 120,
+"misses": 121,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -9794,17 +9798,17 @@
 "misses": 0
 },
 "https://www.nny360.com/news/publicservicenews/24-7-mental-health-crisis-line-launched-for-jefferson-and-lewis-counties/article_4fedde89-238f-5736-af51-7987f722819f.html": {
-"status": "http 429",
+"status": "ok",
 "facts": {
 "phones": [
 "3154050696",
-"3157757552",
 "3157821012",
 "3157822327"
 ],
 "times": [
 "10am",
-"3pm"
+"3pm",
+"8am"
 ]
 },
 "seen": "2026-12-16",
@@ -10018,7 +10022,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10574,7 +10578,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10582,7 +10586,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 105,
+"misses": 106,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10593,7 +10597,7 @@
 "misses": 0
 },
 "https://www.the-reporter.net/stories/food-assistance-resources,71750": {
-"status": "http 403",
+"status": "ok",
 "facts": {
 "phones": [
 "6072144055",
@@ -10668,10 +10672,17 @@
 "facts": {
 "phones": [
 "6072721616",
+"8002467743",
 "8776961996",
-"8778467369"
+"8778467369",
+"8882347243"
 ],
-"times": []
+"times": [
+"4pm",
+"5pm",
+"midnight",
+"noon"
+]
 },
 "seen": "2026-12-16",
 "misses": 0
@@ -10680,7 +10691,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-16",
-"misses": 110,
+"misses": 111,
 "first_miss": "2026-10-21",
 "reported": true
 },
@@ -10961,7 +10972,7 @@
 "misses": 0
 },
 "https://www.womenslaw.org/find-help/ny/finding-lawyer/legal-assistance/all": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "2122215318",
@@ -11149,10 +11160,10 @@
 "facts": {
 "phones": [],
 "times": [
-"1:06am",
-"1:54am",
-"6:30am",
-"7:00am"
+"12:40pm",
+"7:00am",
+"7:30am",
+"9:00am"
 ]
 },
 "seen": "2026-12-16",
@@ -11183,7 +11194,7 @@
 "misses": 0
 },
 "https://www.wyomingcountyny.gov/516/Mental-Health": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "5852835200",
@@ -11196,7 +11207,7 @@
 "misses": 0
 },
 "https://www.wyomingcountyny.gov/Directory.aspx?DID=26": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "5857866060",
@@ -11762,7 +11773,7 @@
 "misses": 0
 },
 "https://www4.schohariecounty-ny.gov/PdfFiles/PdfPostings/SC_Directory.pdf": {
-"status": "ok",
+"status": "error",
 "facts": null,
 "seen": "2026-12-16",
 "misses": 0
