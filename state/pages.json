@@ -477,7 +477,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -626,7 +626,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 98,
+"misses": 99,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1465,7 +1465,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2455,7 +2455,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2549,7 +2549,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2948,7 +2948,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3409,7 +3409,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3705,7 +3705,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3771,7 +3771,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 121,
+"misses": 122,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4438,7 +4438,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4446,7 +4446,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4500,7 +4500,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 25,
+"misses": 26,
 "first_miss": "2026-12-06",
 "reported": true
 },
@@ -4631,7 +4631,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4836,7 +4836,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 27,
+"misses": 28,
 "first_miss": "2026-12-05",
 "reported": true
 },
@@ -5803,13 +5803,13 @@
 "5852689803",
 "5854372206",
 "5854663737",
+"5855931090",
 "5855935600",
 "5859282544",
 "5859681666",
 "5859732222",
 "6073563608",
-"6074788448",
-"6075873992"
+"6074788448"
 ],
 "times": []
 },
@@ -6253,7 +6253,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6264,7 +6264,7 @@
 "times": []
 },
 "seen": "2026-12-18",
-"misses": 71,
+"misses": 72,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6322,7 +6322,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7197,7 +7197,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7205,7 +7205,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7527,7 +7527,7 @@
 ]
 },
 "seen": "2026-12-18",
-"misses": 58,
+"misses": 59,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -8838,7 +8838,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9466,7 +9466,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9474,7 +9474,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 4,
+"misses": 5,
 "first_miss": "2026-12-16",
 "reported": true
 },
@@ -9505,7 +9505,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9535,7 +9535,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -9767,17 +9767,17 @@
 "misses": 0
 },
 "https://www.nny360.com/news/publicservicenews/24-7-mental-health-crisis-line-launched-for-jefferson-and-lewis-counties/article_4fedde89-238f-5736-af51-7987f722819f.html": {
-"status": "http 429",
+"status": "ok",
 "facts": {
 "phones": [
 "3154050696",
+"3157757552",
 "3157821012",
 "3157822327"
 ],
 "times": [
 "10am",
-"3pm",
-"8am"
+"3pm"
 ]
 },
 "seen": "2026-12-18",
@@ -9991,7 +9991,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10547,7 +10547,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 153,
+"misses": 154,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10555,7 +10555,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 109,
+"misses": 110,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10660,7 +10660,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-18",
-"misses": 114,
+"misses": 115,
 "first_miss": "2026-10-21",
 "reported": true
 },
@@ -11130,9 +11130,9 @@
 "phones": [],
 "times": [
 "12:01am",
-"4:08pm",
-"4:36pm",
-"6:00pm"
+"6:30am",
+"7:00am",
+"7:30am"
 ]
 },
 "seen": "2026-12-18",
