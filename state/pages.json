@@ -477,7 +477,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -626,7 +626,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 100,
+"misses": 101,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1465,12 +1465,12 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
 "https://clintoncountyny.gov/node/93": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5185654060",
@@ -2455,7 +2455,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2549,7 +2549,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2948,7 +2948,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3409,7 +3409,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3705,7 +3705,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3744,7 +3744,7 @@
 "misses": 0
 },
 "https://gis.tiogacountyny.gov/departments/mental-hygiene/mh-contacts/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "6076870200",
@@ -3771,7 +3771,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 123,
+"misses": 124,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4429,7 +4429,7 @@
 "misses": 0
 },
 "https://herkimercountyny.gov/download/document.php?docid=5867": {
-"status": "ok",
+"status": "error",
 "facts": null,
 "seen": "2026-12-19",
 "misses": 0
@@ -4438,7 +4438,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4446,7 +4446,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4500,7 +4500,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 27,
+"misses": 28,
 "first_miss": "2026-12-06",
 "reported": true
 },
@@ -4631,7 +4631,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4836,7 +4836,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 29,
+"misses": 30,
 "first_miss": "2026-12-05",
 "reported": true
 },
@@ -5808,7 +5808,8 @@
 "5859732222",
 "6073563608",
 "6074788448",
-"6075873992"
+"6075873992",
+"6075878877"
 ],
 "times": []
 },
@@ -6252,7 +6253,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6263,7 +6264,7 @@
 "times": []
 },
 "seen": "2026-12-19",
-"misses": 73,
+"misses": 74,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6321,7 +6322,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7196,7 +7197,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7204,7 +7205,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7526,7 +7527,7 @@
 ]
 },
 "seen": "2026-12-19",
-"misses": 60,
+"misses": 61,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -8761,7 +8762,7 @@
 "misses": 0
 },
 "https://www.feedmorewny.org/programs-services/find-food/": {
-"status": "ok",
+"status": "http 503",
 "facts": {
 "phones": [
 "7168222002"
@@ -8772,7 +8773,7 @@
 "misses": 0
 },
 "https://www.feedmorewny.org/programs-services/find-food/mobile-food-pantry/": {
-"status": "ok",
+"status": "http 503",
 "facts": {
 "phones": [
 "7168222002"
@@ -8837,7 +8838,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9465,7 +9466,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9473,7 +9474,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 6,
+"misses": 7,
 "first_miss": "2026-12-16",
 "reported": true
 },
@@ -9504,7 +9505,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9534,7 +9535,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 126,
+"misses": 127,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -9773,7 +9774,7 @@
 "misses": 0
 },
 "https://www.nny360.com/news/publicservicenews/24-7-mental-health-crisis-line-launched-for-jefferson-and-lewis-counties/article_4fedde89-238f-5736-af51-7987f722819f.html": {
-"status": "ok",
+"status": "http 429",
 "facts": {
 "phones": [
 "3154050696",
@@ -9997,7 +9998,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10553,7 +10554,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 155,
+"misses": 156,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10561,7 +10562,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 111,
+"misses": 112,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10666,7 +10667,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-19",
-"misses": 116,
+"misses": 117,
 "first_miss": "2026-10-21",
 "reported": true
 },
@@ -10690,7 +10691,7 @@
 "misses": 0
 },
 "https://www.upmc.com/services/womens-health/locations/northwest-pa-ny/jamestown/17-sherman-st-suite-2100": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "4126478762",
