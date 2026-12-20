@@ -1,4 +1,4 @@
-# To check (2026-12-20 03:12 New York time)
+# To check (2026-12-20 10:40 New York time)
 
 Call these places to confirm. When you do, add a correction (see corrections/README.md).
 
@@ -24,8 +24,4 @@ Call these places to confirm. When you do, add a correction (see corrections/REA
 - [ ] **Allegany County Office for the Aging** · 585-268-9390 · https://www.alleganyco.gov/departments/office-for-the-aging/ (phone numbers and hours changed)
 - [ ] **Allegany County Department of Social Services** · 585-268-9622 · https://www.alleganyco.gov/departments/social-services/ (phone numbers and hours changed)
 - [ ] **Allegany County Department of Health** · 585-268-9250 · https://www.alleganyco.gov/health-department/ (phone numbers and hours changed)
-- [ ] **Buffalo & Erie County Public Library - Central Library** · 716-858-8900 · https://www.buffalolib.org/locations-hours/central-downtown-buffalo (hours changed)
-- [ ] **Neighborhood Legal Services - Niagara Falls** · 716-284-8831 · https://www.nls.org/ (hours changed)
-- [ ] **Delaware Opportunities Food Bank** · (607) 746-1685 · https://www.the-reporter.net/stories/food-assistance-resources,71750 (hours changed)
-- [ ] **Walton Food Pantry** · (607) 222-0105 · https://www.the-reporter.net/stories/food-assistance-resources,71750 (hours changed)
 
