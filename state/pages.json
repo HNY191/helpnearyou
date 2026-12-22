@@ -453,7 +453,7 @@
 "misses": 0
 },
 "https://albanycountyny.gov/departments/health": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5184474580",
@@ -474,12 +474,10 @@
 "misses": 0
 },
 "https://albanycountyny.gov/departments/veterans-service-bureau/contact-us": {
-"status": "gone",
+"status": "error",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 2,
-"first_miss": "2026-12-21",
-"reported": true
+"misses": 0
 },
 "https://ampleharvest.org/?p=24631": {
 "status": "ok",
@@ -609,7 +607,7 @@
 "misses": 0
 },
 "https://cacofniagara.org/service_items/ywca-of-the-niagara-frontier/": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162789662",
@@ -626,7 +624,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 106,
+"misses": 107,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -655,18 +653,8 @@
 "https://cawfny.com/career-centers/": {
 "status": "ok",
 "facts": {
-"phones": [
-"5852685176",
-"5852689237",
-"7163723564",
-"7163731880",
-"7168060060"
-],
-"times": [
-"4:30pm",
-"8:00am",
-"8:30am"
-]
+"phones": [],
+"times": []
 },
 "seen": "2026-12-22",
 "misses": 0
@@ -684,7 +672,7 @@
 "misses": 0
 },
 "https://ccwny.org/catholic-charities-hosting-back-to-school-socks-and-undergarment-drive-2/": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162181400",
@@ -696,7 +684,7 @@
 "misses": 0
 },
 "https://ccwny.org/wp-content/uploads/2024/06/Catholic-Charities-Services-6-2024-1.pdf": {
-"status": "ok",
+"status": "error",
 "facts": null,
 "seen": "2026-12-22",
 "misses": 0
@@ -1367,14 +1355,8 @@
 "https://chcb.net/locations/": {
 "status": "ok",
 "facts": {
-"phones": [
-"7169869199"
-],
-"times": [
-"5pm",
-"8am",
-"8pm"
-]
+"phones": [],
+"times": []
 },
 "seen": "2026-12-22",
 "misses": 0
@@ -1491,7 +1473,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 161,
+"misses": 162,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -1579,8 +1561,7 @@
 ],
 "times": [
 "04:48pm",
-"06:06pm",
-"midnight"
+"06:06pm"
 ]
 },
 "seen": "2026-12-22",
@@ -2482,7 +2463,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 161,
+"misses": 162,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2576,7 +2557,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 161,
+"misses": 162,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2975,7 +2956,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 161,
+"misses": 162,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3436,7 +3417,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 161,
+"misses": 162,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3732,7 +3713,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 161,
+"misses": 162,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3771,7 +3752,7 @@
 "misses": 0
 },
 "https://gis.tiogacountyny.gov/departments/mental-hygiene/mh-contacts/": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "6076870200",
@@ -3798,7 +3779,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 129,
+"misses": 130,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4465,7 +4446,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 161,
+"misses": 162,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4473,7 +4454,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 161,
+"misses": 162,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4527,7 +4508,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 33,
+"misses": 34,
 "first_miss": "2026-12-06",
 "reported": true
 },
@@ -4658,7 +4639,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 161,
+"misses": 162,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4811,39 +4792,8 @@
 "https://mohawkvalleyliving.com/giving-back/feeding-hope-across-the-mohawk-valley/": {
 "status": "ok",
 "facts": {
-"phones": [
-"3154293310",
-"3155259206",
-"3157353289",
-"3158949917",
-"3159275021",
-"5182342568",
-"5182343581",
-"5187257110",
-"5187525270",
-"5187740872",
-"5188424202",
-"6075478902"
-],
-"times": [
-"10:00am",
-"11:00am",
-"11:30am",
-"12:00pm",
-"12:30pm",
-"1:00pm",
-"1:30pm",
-"2:00pm",
-"3:00pm",
-"3:30pm",
-"4:00pm",
-"4:30pm",
-"5:00pm",
-"5:30pm",
-"6:00pm",
-"8:30am",
-"9:00am"
-]
+"phones": [],
+"times": []
 },
 "seen": "2026-12-22",
 "misses": 0
@@ -4863,7 +4813,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 35,
+"misses": 36,
 "first_miss": "2026-12-05",
 "reported": true
 },
@@ -5447,7 +5397,7 @@
 "misses": 0
 },
 "https://nyslittree.org/locations/dunkirk-public-library/": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163662511",
@@ -5818,7 +5768,7 @@
 "misses": 0
 },
 "https://opendatany.com/criminal-justice.php?id=32": {
-"status": "http 500",
+"status": "ok",
 "facts": {
 "phones": [
 "5852685394",
@@ -5831,7 +5781,7 @@
 "5852689370",
 "5852689803",
 "5854372206",
-"5855931090",
+"5854663737",
 "5855935600",
 "5859282544",
 "5859681666",
@@ -6097,10 +6047,7 @@
 "https://senecacountyhealthny.gov/?p=6012": {
 "status": "ok",
 "facts": {
-"phones": [
-"3155391920",
-"3155391945"
-],
+"phones": [],
 "times": []
 },
 "seen": "2026-12-22",
@@ -6282,7 +6229,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 161,
+"misses": 162,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6293,7 +6240,7 @@
 "times": []
 },
 "seen": "2026-12-22",
-"misses": 79,
+"misses": 80,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6351,7 +6298,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 161,
+"misses": 162,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6932,7 +6879,7 @@
 "misses": 0
 },
 "https://wellnow.com/urgent-care-centers/new-york/jamestown/15-s-main-street-14701/occupational-medicine": {
-"status": "http 403",
+"status": "ok",
 "facts": {
 "phones": [
 "7162701685",
@@ -7226,7 +7173,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 161,
+"misses": 162,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7234,12 +7181,12 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 161,
+"misses": 162,
 "first_miss": "2026-10-16",
 "reported": true
 },
 "https://www.alleganyco.gov/community-services-2/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [],
 "times": []
@@ -7248,7 +7195,7 @@
 "misses": 0
 },
 "https://www.alleganyco.gov/departments/office-for-the-aging/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [],
 "times": []
@@ -7257,7 +7204,7 @@
 "misses": 0
 },
 "https://www.alleganyco.gov/departments/social-services/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [],
 "times": []
@@ -7266,7 +7213,7 @@
 "misses": 0
 },
 "https://www.alleganyco.gov/health-department/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [],
 "times": []
@@ -7506,7 +7453,7 @@
 ]
 },
 "seen": "2026-12-22",
-"misses": 66,
+"misses": 67,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -7743,10 +7690,7 @@
 "https://www.chsbuffalo.org/services/nurse-family-partnership": {
 "status": "ok",
 "facts": {
-"phones": [
-"7167062112",
-"7167062482"
-],
+"phones": [],
 "times": []
 },
 "seen": "2026-12-22",
@@ -7793,7 +7737,7 @@
 "misses": 0
 },
 "https://www.cnyhealth.com/?p=12910": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "3152531208",
@@ -8767,14 +8711,8 @@
 "https://www.fjcsafe.org/contact/": {
 "status": "ok",
 "facts": {
-"phones": [
-"7165587233"
-],
-"times": [
-"4:00pm",
-"5pm",
-"8:30am"
-]
+"phones": [],
+"times": []
 },
 "seen": "2026-12-22",
 "misses": 0
@@ -8819,7 +8757,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 161,
+"misses": 162,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9458,7 +9396,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 161,
+"misses": 162,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9466,7 +9404,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 12,
+"misses": 13,
 "first_miss": "2026-12-16",
 "reported": true
 },
@@ -9497,7 +9435,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 1,
+"misses": 2,
 "first_miss": "2026-12-22",
 "reported": false
 },
@@ -9527,7 +9465,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 132,
+"misses": 133,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -9991,7 +9929,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 161,
+"misses": 162,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10544,18 +10482,16 @@
 "misses": 0
 },
 "https://www.sunyacc.edu/sites/default/files/Regional%20MH%20Resource%20Guide%20%281%29.pdf": {
-"status": "gone",
+"status": "error",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 161,
-"first_miss": "2026-10-16",
-"reported": true
+"misses": 0
 },
 "https://www.sunysccc.edu/PDF/Current%20Students/Wellness%20and%20Support/Sp23_Community-Resources-Guide.pdf": {
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 117,
+"misses": 118,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10607,7 +10543,6 @@
 "5pm",
 "6:30pm",
 "6pm",
-"7:30pm",
 "7pm",
 "8am",
 "8pm",
@@ -10662,12 +10597,12 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-22",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-21",
 "reported": true
 },
 "https://www.upmc.com/locations/hospitals/chautauqua/services/behavioral-health": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "4126478762",
@@ -11131,10 +11066,10 @@
 "facts": {
 "phones": [],
 "times": [
-"11:19pm",
-"12:01am",
-"7:03pm",
-"9:10pm"
+"11:04am",
+"6:37am",
+"7:00am",
+"7:30am"
 ]
 },
 "seen": "2026-12-22",
