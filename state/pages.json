@@ -477,7 +477,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 1,
+"misses": 2,
 "first_miss": "2026-12-23",
 "reported": false
 },
@@ -626,7 +626,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 108,
+"misses": 109,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1491,7 +1491,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 163,
+"misses": 164,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2481,7 +2481,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 163,
+"misses": 164,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2575,7 +2575,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 163,
+"misses": 164,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2974,7 +2974,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 163,
+"misses": 164,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3435,7 +3435,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 163,
+"misses": 164,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3731,7 +3731,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 163,
+"misses": 164,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3797,7 +3797,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 131,
+"misses": 132,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4464,7 +4464,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 163,
+"misses": 164,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4472,7 +4472,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 163,
+"misses": 164,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4526,7 +4526,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 35,
+"misses": 36,
 "first_miss": "2026-12-06",
 "reported": true
 },
@@ -4657,7 +4657,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 163,
+"misses": 164,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4862,7 +4862,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 37,
+"misses": 38,
 "first_miss": "2026-12-05",
 "reported": true
 },
@@ -5180,7 +5180,9 @@
 "7168755346"
 ],
 "times": [
+"12:30pm",
 "4:30pm",
+"6:00am",
 "8:30am",
 "8am",
 "8pm"
@@ -5199,8 +5201,10 @@
 "7163323085"
 ],
 "times": [
+"12:30pm",
 "4:00pm",
 "4:30pm",
+"6:00am",
 "6:00pm",
 "8:00am",
 "8am",
@@ -5220,8 +5224,10 @@
 "7163320832"
 ],
 "times": [
+"12:30pm",
 "4:00pm",
 "4:30pm",
+"6:00am",
 "6:00pm",
 "8:00am",
 "8am",
@@ -5240,8 +5246,10 @@
 ],
 "times": [
 "10:00am",
+"12:30pm",
 "4:00pm",
 "4:30pm",
+"6:00am",
 "6:00pm",
 "8:00am",
 "8am",
@@ -5261,7 +5269,9 @@
 "7164278000"
 ],
 "times": [
+"12:30pm",
 "4:30pm",
+"6:00am",
 "8:00am",
 "8:00pm",
 "8am",
@@ -5279,7 +5289,9 @@
 "7166484385"
 ],
 "times": [
+"12:30pm",
 "4:30pm",
+"6:00am",
 "7am",
 "8am",
 "8pm"
@@ -5836,7 +5848,6 @@
 "5859282544",
 "5859732222",
 "6073563608",
-"6074788448",
 "6075873992",
 "6075878877"
 ],
@@ -6282,7 +6293,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 163,
+"misses": 164,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6293,7 +6304,7 @@
 "times": []
 },
 "seen": "2026-12-23",
-"misses": 81,
+"misses": 82,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6351,7 +6362,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 163,
+"misses": 164,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7094,7 +7105,7 @@
 "misses": 0
 },
 "https://wgrz.com/article/entertainment/television/programs/daybreak/insidethenewdressforsuccesslocationinnorthbuffalo/71-e1a1d9e3-8614-436d-aff4-87449c691052": {
-"status": "ok",
+"status": "http 403",
 "facts": {
 "phones": [],
 "times": [
@@ -7160,10 +7171,14 @@
 "status": "ok",
 "facts": {
 "phones": [
+"3153768202",
 "8442451922",
 "8886969211"
 ],
-"times": []
+"times": [
+"3pm",
+"9am"
+]
 },
 "seen": "2026-12-23",
 "misses": 0
@@ -7172,11 +7187,16 @@
 "status": "ok",
 "facts": {
 "phones": [
+"3154352700",
+"3154352985",
 "3155052290",
 "8442451922",
 "8886969211"
 ],
-"times": []
+"times": [
+"4pm",
+"8am"
+]
 },
 "seen": "2026-12-23",
 "misses": 0
@@ -7217,7 +7237,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 163,
+"misses": 164,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7225,7 +7245,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 163,
+"misses": 164,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7470,7 +7490,7 @@
 "misses": 0
 },
 "https://www.buffalolib.org/locations-hours/central-downtown-buffalo": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "7168420051",
@@ -7515,13 +7535,13 @@
 "misses": 0
 },
 "https://www.buffalolib.org/sites/default/files/services/Connections%20Guide%202025-2026%20Booklet.pdf": {
-"status": "error",
+"status": "ok",
 "facts": null,
 "seen": "2026-12-23",
 "misses": 0
 },
 "https://www.buffalolib.org/sites/default/files/users/dcteam/new-releases/2023/Food%20Pantry%20Final.pdf": {
-"status": "error",
+"status": "ok",
 "facts": null,
 "seen": "2026-12-23",
 "misses": 0
@@ -7543,7 +7563,7 @@
 ]
 },
 "seen": "2026-12-23",
-"misses": 68,
+"misses": 69,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -7908,7 +7928,7 @@
 "misses": 0
 },
 "https://www.dutchessny.gov/Departments/DBCH/Mental-Health-Services.htm": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "8454859700",
@@ -7925,7 +7945,7 @@
 "misses": 0
 },
 "https://www.dutchessny.gov/Departments/DBCH/dbch.htm": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "8004534666",
@@ -8856,7 +8876,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 163,
+"misses": 164,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9495,7 +9515,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 163,
+"misses": 164,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9503,7 +9523,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 14,
+"misses": 15,
 "first_miss": "2026-12-16",
 "reported": true
 },
@@ -9534,7 +9554,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 3,
+"misses": 4,
 "first_miss": "2026-12-22",
 "reported": true
 },
@@ -9564,7 +9584,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 134,
+"misses": 135,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -9804,7 +9824,7 @@
 "misses": 0
 },
 "https://www.nny360.com/news/publicservicenews/24-7-mental-health-crisis-line-launched-for-jefferson-and-lewis-counties/article_4fedde89-238f-5736-af51-7987f722819f.html": {
-"status": "ok",
+"status": "http 429",
 "facts": {
 "phones": [
 "3154050696",
@@ -10028,7 +10048,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 163,
+"misses": 164,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10584,7 +10604,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 1,
+"misses": 2,
 "first_miss": "2026-12-23",
 "reported": false
 },
@@ -10592,7 +10612,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 119,
+"misses": 120,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10698,7 +10718,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-23",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-21",
 "reported": true
 },
@@ -10722,7 +10742,7 @@
 "misses": 0
 },
 "https://www.upmc.com/services/womens-health/locations/northwest-pa-ny/jamestown/17-sherman-st-suite-2100": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "4126478762",
@@ -10903,7 +10923,7 @@
 "misses": 0
 },
 "https://www.wgrz.com/article/news/local/code-blue-shelters-open-thursday-night-in-buffalo-and-southern-erie-county/71-cc3fc3b6-19a4-4c8e-be14-fb24cc324c44": {
-"status": "ok",
+"status": "http 403",
 "facts": {
 "phones": [
 "7162402220"
@@ -11167,9 +11187,9 @@
 "facts": {
 "phones": [],
 "times": [
-"4:36pm",
-"7:02pm",
-"7:30pm",
+"6:30am",
+"7:15am",
+"8:00am",
 "8:49pm"
 ]
 },
