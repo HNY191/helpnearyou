@@ -1,6 +1,10 @@
-# To check (2026-12-22 12:31 New York time)
+# To check (2026-12-23 03:48 New York time)
 
 Call these places to confirm. When you do, add a correction (see corrections/README.md).
+
+## Web page gone on two different days: may have closed (or the site moved the page)
+- [ ] **Montgomery County Community Services** · 518-853-8200 · https://www.mayfieldk12.com/wp-content/uploads/Human-Services-Directory.pdf
+- [ ] **St. Mary's Healthcare 24 Hour Crisis Line** · 518-842-9111 · https://www.mayfieldk12.com/wp-content/uploads/Human-Services-Directory.pdf
 
 ## The phone numbers or hours on these pages changed: call to confirm
 - [ ] **Cattaraugus County One Stop Career Center** · 716-373-1880 · https://cawfny.com/career-centers/ (phone numbers and hours changed)
@@ -8,7 +12,6 @@ Call these places to confirm. When you do, add a correction (see corrections/REA
 - [ ] **Community Health Center of Buffalo - Benwood Ave** · 716-986-9199 · https://chcb.net/locations/ (phone numbers and hours changed)
 - [ ] **Community Health Center of Buffalo - Cheektowaga** · 716-986-9199 · https://chcb.net/locations/ (phone numbers and hours changed)
 - [ ] **Community Health Center of Buffalo - Westminster Commons (BFNC)** · 716-986-9199 · https://chcb.net/locations/ (phone numbers and hours changed)
-- [ ] **Chemung County Mental Health Crisis Program (24/7)** · 607-442-6900 · https://digital-release.mytwintiers.com/?p=2241071 (hours changed)
 - [ ] **Mother Marianne's West Side Kitchen** · (315) 735-3289 · https://mohawkvalleyliving.com/giving-back/feeding-hope-across-the-mohawk-valley/ (phone numbers and hours changed)
 - [ ] **Utica Food Pantry** · (315) 927-5021 · https://mohawkvalleyliving.com/giving-back/feeding-hope-across-the-mohawk-valley/ (phone numbers and hours changed)
 - [ ] **Feed Our Vets** · (315) 525-9206 · https://mohawkvalleyliving.com/giving-back/feeding-hope-across-the-mohawk-valley/ (phone numbers and hours changed)
@@ -20,9 +23,14 @@ Call these places to confirm. When you do, add a correction (see corrections/REA
 - [ ] **Cooperstown Food Pantry** · (607) 547-8902 · https://mohawkvalleyliving.com/giving-back/feeding-hope-across-the-mohawk-valley/ (phone numbers and hours changed)
 - [ ] **Allegany County Youth Bureau** · 585-268-5394 · https://opendatany.com/criminal-justice.php?id=32 (phone numbers changed)
 - [ ] **Seneca County Public Health** · 315-539-1920 · https://senecacountyhealthny.gov/?p=6012 (phone numbers changed)
+- [ ] **Lewis County Opportunities Food Pantry** · (315) 376-8202 · https://www.211cny.com/resource/new-bremen-food-pantry/ (phone numbers and hours changed)
+- [ ] **Onondaga County Department of Social Services - Economic Security** · 315-435-2700 · https://www.211cny.com/resource/onondaga-county-department-of-social-services/ (phone numbers and hours changed)
+- [ ] **Allegany County Community Services** · 585-593-1991 · https://www.alleganyco.gov/community-services-2/ (phone numbers and hours changed)
+- [ ] **Allegany County 24 Hour Crisis Hotline** · 1-888-448-3367 · https://www.alleganyco.gov/community-services-2/ (phone numbers and hours changed)
+- [ ] **Allegany County Office for the Aging** · 585-268-9390 · https://www.alleganyco.gov/departments/office-for-the-aging/ (phone numbers and hours changed)
+- [ ] **Allegany County Department of Social Services** · 585-268-9622 · https://www.alleganyco.gov/departments/social-services/ (phone numbers and hours changed)
+- [ ] **Allegany County Department of Health** · 585-268-9250 · https://www.alleganyco.gov/health-department/ (phone numbers and hours changed)
 - [ ] **Nurse-Family Partnership (Catholic Health) - first-time moms** · 716-706-2482 · https://www.chsbuffalo.org/services/nurse-family-partnership (phone numbers changed)
 - [ ] **Family Justice Center of Erie County** · 716-558-7233 · https://www.fjcsafe.org/contact/ (phone numbers and hours changed)
-- [ ] **Delaware Opportunities Food Bank** · (607) 746-1685 · https://www.the-reporter.net/stories/food-assistance-resources,71750 (hours changed)
-- [ ] **Walton Food Pantry** · (607) 222-0105 · https://www.the-reporter.net/stories/food-assistance-resources,71750 (hours changed)
 - [ ] **Fredonia First Baptist Church Clothes Closet** · no phone · https://www.wpkyonline.com/?p=117239 (hours changed)
 
