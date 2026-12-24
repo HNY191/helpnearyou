@@ -477,7 +477,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 3,
+"misses": 4,
 "first_miss": "2026-12-23",
 "reported": true
 },
@@ -639,7 +639,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 110,
+"misses": 111,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1504,7 +1504,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 165,
+"misses": 166,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -1599,7 +1599,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/akron/hearts-and-hands-ae0d88bc": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7164068311"
@@ -1610,7 +1610,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/alden/alden-marilla-food-pantry-1797f9ff": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [],
 "times": [
@@ -1622,7 +1622,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/amherst/new-beginnings-food-pantry-food-distribution-center-6fbeabb7": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7166919456"
@@ -1636,7 +1636,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/amherst/st-vincent-depaul-st-leo-s-d161ff61": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7166919456"
@@ -1650,7 +1650,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/angelica/first-baptist-church-d764c176": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5857478499"
@@ -1664,7 +1664,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/blasdell/blasdell-church-of-christ-food-pantry-b5b58ac3": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7168235137"
@@ -1675,7 +1675,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/bolivar/accord-bolivar-richburg-mhs-pup-8a6af48c": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [],
 "times": []
@@ -1684,7 +1684,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/920-tifft-street-e77a27f2": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -1702,7 +1702,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/943-jefferson-ave-ec5e6f09": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -1720,7 +1720,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/antioch-baptist-food-pantry-db73469a": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -1738,7 +1738,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/b-f-n-c-food-share-c2c1a96c": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -1756,7 +1756,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/b-l-e-s-food-pantry-buff-luth-em-ser-f6160bfa": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -1774,7 +1774,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/belle-center-food-pantry-43bbaf99": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -1792,7 +1792,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/black-rock-riverside-food-pantry-37bd95c6": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -1810,7 +1810,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/buffalo-urban-league-pantry-836f8d41": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -1828,7 +1828,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/c-a-o-of-erie-county-pantry-cef5471c": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -1846,7 +1846,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/catholic-central-helping-hands-food-pantry-food-distribution-center-d27a0a0f": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -1865,7 +1865,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/catholic-charities-rich-street-food-pantry-c70eae43": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -1883,7 +1883,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/city-mission-society-inc-pantry-8920bdf0": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -1902,7 +1902,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/coldspring-community-foundation-20a38382": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -1920,7 +1920,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/creative-restorations-food-pantry-8558a01c": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -1938,7 +1938,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/durham-memorial-central-city-cafe-4bca9153": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -1956,7 +1956,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/edison-street-manna-from-heaven-0b34ea0c": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -1974,7 +1974,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/expressway-assembly-of-god-food-pantry-14ef5334": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -1992,7 +1992,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/first-shiloh-baptist-church-5a0ab7af": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -2011,7 +2011,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/grace-lutheran-church-pantry-b35b556b": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -2029,7 +2029,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/greater-works-christian-fellowship-food-pantry-clothing-closet-a77538f4": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -2048,7 +2048,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/hispanics-united-of-buffalo-240bec52": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -2066,7 +2066,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/humboldt-parkway-baptist-church-868e1ba7": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -2084,7 +2084,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/macedonia-baptist-church-pantry-9582c30d": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -2102,7 +2102,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/matt-urban-center-food-pantry-7d5ddfc1": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -2120,7 +2120,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/network-of-religious-communities-c95cead0": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -2139,7 +2139,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/old-first-ward-buffalo-river-food-pantry-b7429e79": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -2158,7 +2158,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/our-lady-of-charity-parish-community-dinner-04de637f": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -2176,7 +2176,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/response-to-love-center-pantry-46412bc8": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -2195,7 +2195,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/st-lawrence-outreach-pantry-97fa32a2": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -2214,7 +2214,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/st-philip-s-episcopal-church-f15cfbf8": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -2233,7 +2233,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/st-vincent-depaul-dining-room-0fc41d81": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -2251,7 +2251,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/the-genesis-center-food-pantry-24043c00": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -2269,7 +2269,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/trinity-baptist-church-outreach-8bf2c583": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -2287,7 +2287,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/buffalo/west-side-community-services-d001a6e6": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163321168",
@@ -2306,7 +2306,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/canaseraga/helpful-hands-hopeful-hearts-pup-canaseraga-village-park-75ddae73": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5852451618"
@@ -2317,7 +2317,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/cattaraugus/cattaraugus-food-pantry-6a51769f": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [],
 "times": [
@@ -2329,7 +2329,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/cheektowaga/2145-old-union-road-0beef9d8": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162181484",
@@ -2349,7 +2349,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/cheektowaga/cedar-grove-food-pantry-15aa8935": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162181484",
@@ -2364,7 +2364,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/cheektowaga/sister-mary-josette-food-pantry-at-villa-maria-779a0ae3": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162181484",
@@ -2382,7 +2382,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/cheektowaga/st-luke-food-pantry-1271ff5e": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162181484",
@@ -2400,7 +2400,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/city-of-buffalo/catholic-charities-lovejoy-pantry-3f3068c7": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [],
 "times": [
@@ -2412,7 +2412,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/colden/bread-of-life-outreach-c2265541": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [],
 "times": [
@@ -2424,7 +2424,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/cuba/accord-cuba-baptist-church-pup-5e69b169": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5852687605"
@@ -2435,7 +2435,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/depew/st-martha-s-pantry-4f44b685": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162891370"
@@ -2449,7 +2449,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/depew/tri-community-food-pantry-depew-b054eb5d": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162891370"
@@ -2465,7 +2465,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/east-aurora/fish-of-east-aurora-inc-599a807a": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5856893716"
@@ -2479,7 +2479,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/ellicottville/u-c-of-e-community-food-pantry-7300a993": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [],
 "times": [
@@ -2491,15 +2491,13 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/franklinville/catholic-charities-franklinville-food-pantry-4aa3fd72": {
-"status": "gone",
+"status": "error",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 165,
-"first_miss": "2026-10-16",
-"reported": true
+"misses": 0
 },
 "https://directory.plentiful.org/new-york/fredonia/family-church-fredonia-5bb41fa8": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7166728100",
@@ -2512,7 +2510,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/fredonia/fredonia-first-methodist-church-a7f30830": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7166728100",
@@ -2528,7 +2526,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/friendship/accord-saputo-friendship-pup-752520eb": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [],
 "times": []
@@ -2537,7 +2535,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/getzville/town-square-food-pantry-1c6e0799": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162181421"
@@ -2551,7 +2549,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/glens-falls/open-door-food-pantry-602b58ec": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5187920989",
@@ -2568,7 +2566,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/glens-falls/salvation-army-glens-falls-food-pantry-68d20a71": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5187920989",
@@ -2585,15 +2583,13 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/gloversville/salvation-army-gloversville-sk-a9cee130": {
-"status": "gone",
+"status": "error",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 165,
-"first_miss": "2026-10-16",
-"reported": true
+"misses": 0
 },
 "https://directory.plentiful.org/new-york/gloversville/the-gathering-6e25b068": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5187250542",
@@ -2609,7 +2605,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/hamburg/old-time-baptist-food-pantry-d105d853": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7166481725"
@@ -2623,7 +2619,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/hinsdale/hinsdale-ischua-food-pantry-89a77947": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7165578745"
@@ -2634,7 +2630,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/hudson": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5182918779",
@@ -2651,7 +2647,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/indian-lake/hamilton-county-wic-indian-lake-fa12762b": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5186485911",
@@ -2663,7 +2659,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/irving/44-seneca-senior-center-a73b185f": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7165324900"
@@ -2674,7 +2670,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/kenmore/knox-community-table-d5850819": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162181484"
@@ -2688,7 +2684,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/lackawanna/olv-human-services-cc-s-cabinet-food-pantry-1063a055": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7168244760"
@@ -2702,7 +2698,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/lackawanna/s-b-c-foundation-lackawanna-f49ae218": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7168244760"
@@ -2716,7 +2712,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/lakeview/southtowns-christian-food-pantry-369d9e29": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [],
 "times": [
@@ -2728,7 +2724,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/lancaster/trinity-pantry-5ed165d9": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [],
 "times": [
@@ -2740,7 +2736,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/little-genesee/bolivar-food-pantry-af022c58": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5859281403"
@@ -2754,7 +2750,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/little-valley/little-valley-food-pantry-f2a7cd3d": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7169386150",
@@ -2769,7 +2765,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/lockport/youth-mentoring-services-of-niagara-county-food-pantry-4d394537": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7164335252",
@@ -2783,7 +2779,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/niagara-falls/christ-redemption-tabernacle-food-pantry-2ce37733": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162181484",
@@ -2799,7 +2795,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/niagara-falls/divine-mercy-food-pantry-c227414b": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162181484",
@@ -2815,7 +2811,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/niagara-falls/fumc-free-community-dinner-4e158b54": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162181484",
@@ -2831,7 +2827,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/niagara-falls/heart-love-and-soul-inc-niagara-falls-5b8db473": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162181484",
@@ -2848,7 +2844,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/niagara-falls/magdalene-project-soup-kitchen-food-distribution-center-cdf196ec": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162181484",
@@ -2861,7 +2857,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/niagara-falls/st-john-de-la-salle-community-care-9a4786b2": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162181484",
@@ -2877,7 +2873,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/north-collins/eden-north-collins-food-pantry-4fb34256": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7163372965"
@@ -2891,7 +2887,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/north-evans/ogn-operation-good-neighbor-food-pantry-640b12f3": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7166275194"
@@ -2905,7 +2901,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/north-tonawanda/north-tonawanda-inter-church-food-pantry-af7174bb": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7166928552",
@@ -2920,7 +2916,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/olean": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5852687605",
@@ -2939,7 +2935,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/oneida/church-on-the-rock-pantry-e9fd42a6": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "3153638227",
@@ -2955,7 +2951,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/oneida/karing-kitchen-4ded0319": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "3153638227",
@@ -2968,7 +2964,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/oneida/st-patrick-s-food-pantry-913bbe47": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "3153638227",
@@ -2984,15 +2980,13 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/oneonta/the-salvation-army-of-oneonta-ny-1b787977": {
-"status": "gone",
+"status": "error",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 165,
-"first_miss": "2026-10-16",
-"reported": true
+"misses": 0
 },
 "https://directory.plentiful.org/new-york/orchard-park/tabernacle-food-pantry-be0144de": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [],
 "times": [
@@ -3004,7 +2998,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/plattsburgh": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5185616310",
@@ -3021,7 +3015,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/plattsburgh/salvation-army-plattsburgh-food-pantry-e15a7b3e": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5185616310",
@@ -3037,7 +3031,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/portville/portville-community-food-pantry-food-distribution-center-1ed6b5be": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [],
 "times": [
@@ -3049,7 +3043,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/randolph/randolph-community-cupboard-1df57085": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [],
 "times": [
@@ -3061,7 +3055,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/ransomville/care-n-share-food-pantry-ransomville-64402ee8": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7167911268"
@@ -3072,7 +3066,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/salamanca/seneca-nation-food-pantry-8e5ac4e0": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7169451041",
@@ -3085,7 +3079,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/sanborn/hearts-food-pantry-express-at-the-way-church-58b38dca": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7168773536"
@@ -3096,7 +3090,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/saranac-lake": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5184834369",
@@ -3113,7 +3107,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/saranac-lake/community-supper-soup-kitchen-5fd30961": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5188913473",
@@ -3127,7 +3121,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/saranac-lake/saranac-lake-interfaith-food-pantry-5424535e": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5188913473",
@@ -3141,7 +3135,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/springville/southern-tier-food-pantry-at-the-trading-post-48fe0099": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7165924455",
@@ -3154,7 +3148,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/springville/springville-concord-food-pantry-119696ff": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7165924455",
@@ -3167,7 +3161,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/tonawanda/saint-faustina-s-gate-food-distribution-center-ccdb490c": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7164813043",
@@ -3186,7 +3180,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/tonawanda/st-vincent-depaul-st-amelia-c5ae2407": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7164813043",
@@ -3205,7 +3199,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/utica/rescue-mission-of-utica-soup-kitchen-80a9f3b5": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "3157246000",
@@ -3223,7 +3217,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/utica/the-salvation-army-of-utica-food-pantry-3be760d3": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "3157246000",
@@ -3242,7 +3236,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/watkins-glen": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "6072153422",
@@ -3255,7 +3249,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/wellsville/accord-northern-lights-pup-0de0b6fa": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "5852687605",
@@ -3268,7 +3262,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/west-seneca/14-holy-helpers-sharing-committee-ff512445": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7165744411",
@@ -3283,7 +3277,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/west-seneca/west-seneca-community-food-pantry-8edbdc2d": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7165744411",
@@ -3298,7 +3292,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/williamsville/evangel-food-pantry-greiner-road-b3c7e9a6": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [],
 "times": [
@@ -3312,7 +3306,7 @@
 "misses": 0
 },
 "https://directory.plentiful.org/new-york/wilson/wilson-community-food-pantry-419b3f9a": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7165441911"
@@ -3448,7 +3442,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 165,
+"misses": 166,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3744,7 +3738,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 165,
+"misses": 166,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3810,7 +3804,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -4477,7 +4471,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 165,
+"misses": 166,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4485,7 +4479,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 165,
+"misses": 166,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4539,7 +4533,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 37,
+"misses": 38,
 "first_miss": "2026-12-06",
 "reported": true
 },
@@ -4670,7 +4664,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 165,
+"misses": 166,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4875,7 +4869,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 39,
+"misses": 40,
 "first_miss": "2026-12-05",
 "reported": true
 },
@@ -5193,7 +5187,8 @@
 "7168755346"
 ],
 "times": [
-"12:30pm",
+"12pm",
+"2pm",
 "4:30pm",
 "6:00am",
 "8:30am",
@@ -5214,7 +5209,8 @@
 "7163323085"
 ],
 "times": [
-"12:30pm",
+"12pm",
+"2pm",
 "4:00pm",
 "4:30pm",
 "6:00am",
@@ -5237,7 +5233,8 @@
 "7163320832"
 ],
 "times": [
-"12:30pm",
+"12pm",
+"2pm",
 "4:00pm",
 "4:30pm",
 "6:00am",
@@ -5259,7 +5256,8 @@
 ],
 "times": [
 "10:00am",
-"12:30pm",
+"12pm",
+"2pm",
 "4:00pm",
 "4:30pm",
 "6:00am",
@@ -5282,7 +5280,8 @@
 "7164278000"
 ],
 "times": [
-"12:30pm",
+"12pm",
+"2pm",
 "4:30pm",
 "6:00am",
 "8:00am",
@@ -5302,7 +5301,8 @@
 "7166484385"
 ],
 "times": [
-"12:30pm",
+"12pm",
+"2pm",
 "4:30pm",
 "6:00am",
 "7am",
@@ -5861,6 +5861,7 @@
 "5859282544",
 "5859681666",
 "6073563608",
+"6074788448",
 "6075873992",
 "6075878877"
 ],
@@ -6306,7 +6307,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 165,
+"misses": 166,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6317,7 +6318,7 @@
 "times": []
 },
 "seen": "2026-12-24",
-"misses": 83,
+"misses": 84,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -6375,7 +6376,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 165,
+"misses": 166,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7200,11 +7201,16 @@
 "status": "ok",
 "facts": {
 "phones": [
+"3154352700",
+"3154352985",
 "3155052290",
 "8442451922",
 "8886969211"
 ],
-"times": []
+"times": [
+"4pm",
+"8am"
+]
 },
 "seen": "2026-12-24",
 "misses": 0
@@ -7245,7 +7251,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 165,
+"misses": 166,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7253,7 +7259,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 165,
+"misses": 166,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -7571,7 +7577,7 @@
 ]
 },
 "seen": "2026-12-24",
-"misses": 70,
+"misses": 71,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -7882,7 +7888,8 @@
 "times": [
 "5pm",
 "7pm",
-"8am"
+"8am",
+"noon"
 ]
 },
 "seen": "2026-12-24",
@@ -8884,7 +8891,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 165,
+"misses": 166,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9523,7 +9530,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 165,
+"misses": 166,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9531,7 +9538,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 16,
+"misses": 17,
 "first_miss": "2026-12-16",
 "reported": true
 },
@@ -9562,7 +9569,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 5,
+"misses": 6,
 "first_miss": "2026-12-22",
 "reported": true
 },
@@ -9592,7 +9599,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 136,
+"misses": 137,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -10056,7 +10063,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 165,
+"misses": 166,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -10612,7 +10619,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 3,
+"misses": 4,
 "first_miss": "2026-12-23",
 "reported": true
 },
@@ -10620,7 +10627,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 121,
+"misses": 122,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10726,12 +10733,12 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-24",
-"misses": 126,
+"misses": 127,
 "first_miss": "2026-10-21",
 "reported": true
 },
 "https://www.upmc.com/locations/hospitals/chautauqua/services/behavioral-health": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "4126478762",
@@ -11188,10 +11195,10 @@
 "facts": {
 "phones": [],
 "times": [
-"1:37pm",
-"3:00pm",
-"5:44pm",
-"7:02pm"
+"10:35am",
+"6:30am",
+"7:00am",
+"9:19am"
 ]
 },
 "seen": "2026-12-24",
