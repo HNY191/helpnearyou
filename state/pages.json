@@ -477,7 +477,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 3,
+"misses": 4,
 "first_miss": "2026-12-26",
 "reported": true
 },
@@ -622,7 +622,7 @@
 "misses": 0
 },
 "https://cacofniagara.org/service_items/ywca-of-the-niagara-frontier/": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162789662",
@@ -639,7 +639,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 116,
+"misses": 117,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1504,7 +1504,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 171,
+"misses": 172,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2738,13 +2738,15 @@
 "misses": 0
 },
 "https://ecmc.edu/?p=12270": {
-"status": "error",
+"status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 0
+"misses": 1,
+"first_miss": "2026-12-27",
+"reported": false
 },
 "https://ecmc.edu/health-services-and-doctors/behavioral-health/cpep-comprehensive-psychiatric-emergency-program": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "7168983000"
@@ -3035,7 +3037,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 171,
+"misses": 172,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3101,7 +3103,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 139,
+"misses": 140,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -3768,7 +3770,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 171,
+"misses": 172,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3776,7 +3778,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 171,
+"misses": 172,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3830,7 +3832,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 43,
+"misses": 44,
 "first_miss": "2026-12-06",
 "reported": true
 },
@@ -3961,7 +3963,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 171,
+"misses": 172,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4166,7 +4168,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 45,
+"misses": 46,
 "first_miss": "2026-12-05",
 "reported": true
 },
@@ -4747,7 +4749,7 @@
 "misses": 0
 },
 "https://nyslittree.org/locations/dunkirk-public-library/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "7163662511",
@@ -5130,13 +5132,13 @@
 "5852689246",
 "5852689370",
 "5852689803",
+"5854372206",
 "5854663737",
 "5855931090",
 "5855935600",
 "5859282544",
-"5859681666",
 "5859732222",
-"6074788448",
+"6073563608",
 "6075873992",
 "6075878877"
 ],
@@ -5582,7 +5584,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 171,
+"misses": 172,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -5593,7 +5595,7 @@
 "times": []
 },
 "seen": "2026-12-27",
-"misses": 89,
+"misses": 90,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -5651,7 +5653,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 171,
+"misses": 172,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6460,10 +6462,14 @@
 "status": "ok",
 "facts": {
 "phones": [
+"3153768202",
 "8442451922",
 "8886969211"
 ],
-"times": []
+"times": [
+"3pm",
+"9am"
+]
 },
 "seen": "2026-12-27",
 "misses": 0
@@ -6472,11 +6478,16 @@
 "status": "ok",
 "facts": {
 "phones": [
+"3154352700",
+"3154352985",
 "3155052290",
 "8442451922",
 "8886969211"
 ],
-"times": []
+"times": [
+"4pm",
+"8am"
+]
 },
 "seen": "2026-12-27",
 "misses": 0
@@ -6517,7 +6528,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 171,
+"misses": 172,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6525,7 +6536,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 171,
+"misses": 172,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6843,7 +6854,7 @@
 ]
 },
 "seen": "2026-12-27",
-"misses": 76,
+"misses": 77,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -7262,7 +7273,7 @@
 "misses": 0
 },
 "https://www.ecmc.edu/ecmc-opens-new-center-for-dental-care/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "7162187399",
@@ -8156,7 +8167,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 171,
+"misses": 172,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -8795,7 +8806,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 171,
+"misses": 172,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -8803,7 +8814,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 22,
+"misses": 23,
 "first_miss": "2026-12-16",
 "reported": true
 },
@@ -8834,7 +8845,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 11,
+"misses": 12,
 "first_miss": "2026-12-22",
 "reported": true
 },
@@ -8864,7 +8875,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 142,
+"misses": 143,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -9327,7 +9338,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 171,
+"misses": 172,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9883,7 +9894,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 9,
+"misses": 10,
 "first_miss": "2026-12-23",
 "reported": true
 },
@@ -9891,7 +9902,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 127,
+"misses": 128,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -9997,7 +10008,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-27",
-"misses": 132,
+"misses": 133,
 "first_miss": "2026-10-21",
 "reported": true
 },
@@ -10021,7 +10032,7 @@
 "misses": 0
 },
 "https://www.upmc.com/services/womens-health/locations/northwest-pa-ny/jamestown/17-sherman-st-suite-2100": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "4126478762",
