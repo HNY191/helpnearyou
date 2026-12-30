@@ -477,7 +477,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 9,
+"misses": 10,
 "first_miss": "2026-12-26",
 "reported": true
 },
@@ -639,7 +639,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 122,
+"misses": 123,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1504,7 +1504,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 177,
+"misses": 178,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2738,15 +2738,13 @@
 "misses": 0
 },
 "https://ecmc.edu/?p=12270": {
-"status": "gone",
+"status": "error",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 2,
-"first_miss": "2026-12-29",
-"reported": true
+"misses": 0
 },
 "https://ecmc.edu/health-services-and-doctors/behavioral-health/cpep-comprehensive-psychiatric-emergency-program": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7168983000"
@@ -3037,7 +3035,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 177,
+"misses": 178,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3076,7 +3074,7 @@
 "misses": 0
 },
 "https://gis.tiogacountyny.gov/departments/mental-hygiene/mh-contacts/": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "6076870200",
@@ -3103,7 +3101,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 145,
+"misses": 146,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -3770,7 +3768,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 177,
+"misses": 178,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3778,7 +3776,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 177,
+"misses": 178,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3832,7 +3830,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 49,
+"misses": 50,
 "first_miss": "2026-12-06",
 "reported": true
 },
@@ -3963,7 +3961,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 177,
+"misses": 178,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -4168,7 +4166,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 51,
+"misses": 52,
 "first_miss": "2026-12-05",
 "reported": true
 },
@@ -4487,6 +4485,7 @@
 ],
 "times": [
 "4:30pm",
+"6:00am",
 "8:30am",
 "8am",
 "8pm"
@@ -4507,6 +4506,7 @@
 "times": [
 "4:00pm",
 "4:30pm",
+"6:00am",
 "6:00pm",
 "8:00am",
 "8am",
@@ -4528,6 +4528,7 @@
 "times": [
 "4:00pm",
 "4:30pm",
+"6:00am",
 "6:00pm",
 "8:00am",
 "8am",
@@ -4548,6 +4549,7 @@
 "10:00am",
 "4:00pm",
 "4:30pm",
+"6:00am",
 "6:00pm",
 "8:00am",
 "8am",
@@ -4568,6 +4570,7 @@
 ],
 "times": [
 "4:30pm",
+"6:00am",
 "8:00am",
 "8:00pm",
 "8am",
@@ -4586,6 +4589,7 @@
 ],
 "times": [
 "4:30pm",
+"6:00am",
 "7am",
 "8am",
 "8pm"
@@ -5143,7 +5147,8 @@
 "5859681666",
 "6073563608",
 "6074788448",
-"6075873992"
+"6075873992",
+"6075878877"
 ],
 "times": []
 },
@@ -5587,7 +5592,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 177,
+"misses": 178,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -5598,7 +5603,7 @@
 "times": []
 },
 "seen": "2026-12-30",
-"misses": 95,
+"misses": 96,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -5656,7 +5661,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 177,
+"misses": 178,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6531,7 +6536,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 177,
+"misses": 178,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6539,7 +6544,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 177,
+"misses": 178,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6857,7 +6862,7 @@
 ]
 },
 "seen": "2026-12-30",
-"misses": 82,
+"misses": 83,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -7104,7 +7109,7 @@
 "misses": 0
 },
 "https://www.clintoncountyny.gov/aging/snapshots/community-meals": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "5185612244",
@@ -7276,7 +7281,7 @@
 "misses": 0
 },
 "https://www.ecmc.edu/ecmc-opens-new-center-for-dental-care/": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162187399",
@@ -8170,7 +8175,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 177,
+"misses": 178,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -8594,14 +8599,14 @@
 "phones": [],
 "times": [
 "1:00pm",
-"2:00pm",
 "2:30pm",
-"3:00pm",
-"3:30pm",
-"4:30pm",
 "5:00pm",
+"5:30pm",
 "6:00pm",
-"6:30pm"
+"6:30pm",
+"7:00pm",
+"7:30pm",
+"9:00pm"
 ]
 },
 "seen": "2026-12-30",
@@ -8808,7 +8813,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 177,
+"misses": 178,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -8816,7 +8821,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 28,
+"misses": 29,
 "first_miss": "2026-12-16",
 "reported": true
 },
@@ -8847,7 +8852,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 17,
+"misses": 18,
 "first_miss": "2026-12-22",
 "reported": true
 },
@@ -8877,7 +8882,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 148,
+"misses": 149,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -9337,7 +9342,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 177,
+"misses": 178,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9893,7 +9898,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 15,
+"misses": 16,
 "first_miss": "2026-12-23",
 "reported": true
 },
@@ -9901,7 +9906,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 133,
+"misses": 134,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -10007,12 +10012,12 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-30",
-"misses": 138,
+"misses": 139,
 "first_miss": "2026-10-21",
 "reported": true
 },
 "https://www.upmc.com/locations/hospitals/chautauqua/services/behavioral-health": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "4126478762",
@@ -10471,7 +10476,7 @@
 "times": [
 "10:30pm",
 "11:56pm",
-"1:00pm",
+"3:50am",
 "4:00pm"
 ]
 },
@@ -10750,7 +10755,8 @@
 "7168317007",
 "7168343131",
 "7168588530",
-"7168824357"
+"7168824357",
+"8886969211"
 ],
 "times": [
 "11pm",
