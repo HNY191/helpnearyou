@@ -1,4 +1,4 @@
-# To check (2026-12-31 04:27 New York time)
+# To check (2026-12-31 12:51 New York time)
 
 Call these places to confirm. When you do, add a correction (see corrections/README.md).
 
@@ -20,12 +20,16 @@ Call these places to confirm. When you do, add a correction (see corrections/REA
 - [ ] **Cooperstown Food Pantry** · (607) 547-8902 · https://mohawkvalleyliving.com/giving-back/feeding-hope-across-the-mohawk-valley/ (phone numbers and hours changed)
 - [ ] **Allegany County Youth Bureau** · 585-268-5394 · https://opendatany.com/criminal-justice.php?id=32 (phone numbers changed)
 - [ ] **Seneca County Public Health** · 315-539-1920 · https://senecacountyhealthny.gov/?p=6012 (phone numbers changed)
+- [ ] **Lewis County Opportunities Food Pantry** · (315) 376-8202 · https://www.211cny.com/resource/new-bremen-food-pantry/ (phone numbers and hours changed)
 - [ ] **Allegany County Community Services** · 585-593-1991 · https://www.alleganyco.gov/community-services-2/ (phone numbers and hours changed)
 - [ ] **Allegany County 24 Hour Crisis Hotline** · 1-888-448-3367 · https://www.alleganyco.gov/community-services-2/ (phone numbers and hours changed)
 - [ ] **Allegany County Office for the Aging** · 585-268-9390 · https://www.alleganyco.gov/departments/office-for-the-aging/ (phone numbers and hours changed)
 - [ ] **Allegany County Department of Social Services** · 585-268-9622 · https://www.alleganyco.gov/departments/social-services/ (phone numbers and hours changed)
 - [ ] **Allegany County Department of Health** · 585-268-9250 · https://www.alleganyco.gov/health-department/ (phone numbers and hours changed)
+- [ ] **Buffalo & Erie County Public Library - Central Library** · 716-858-8900 · https://www.buffalolib.org/locations-hours/central-downtown-buffalo (hours changed)
 - [ ] **Nurse-Family Partnership (Catholic Health) - first-time moms** · 716-706-2482 · https://www.chsbuffalo.org/services/nurse-family-partnership (phone numbers changed)
 - [ ] **Family Justice Center of Erie County** · 716-558-7233 · https://www.fjcsafe.org/contact/ (phone numbers and hours changed)
+- [ ] **Genesee County Mental Health Services** · 585-344-1421 · https://www.geneseeny.gov/Department-Content/Mental-Health (phone numbers and hours changed)
+- [ ] **Care & Crisis Helpline (Genesee County)** · 585-283-5200 · https://www.geneseeny.gov/Department-Content/Mental-Health (phone numbers and hours changed)
 - [ ] **Fredonia First Baptist Church Clothes Closet** · no phone · https://www.wpkyonline.com/?p=117239 (hours changed)
 

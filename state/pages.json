@@ -477,7 +477,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 11,
+"misses": 12,
 "first_miss": "2026-12-26",
 "reported": true
 },
@@ -591,7 +591,7 @@
 "misses": 0
 },
 "https://buffalo.com/community/haircuts-for-those-in-need-offers-transformational-trims/article_c5265b8e-6ebb-11ef-8533-2b87ecbd01f2.html": {
-"status": "http 429",
+"status": "ok",
 "facts": {
 "phones": [],
 "times": []
@@ -639,7 +639,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 124,
+"misses": 125,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -668,8 +668,18 @@
 "https://cawfny.com/career-centers/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"5852685176",
+"5852689237",
+"7163723564",
+"7163731880",
+"7168060060"
+],
+"times": [
+"4:30pm",
+"8:00am",
+"8:30am"
+]
 },
 "seen": "2026-12-31",
 "misses": 0
@@ -689,7 +699,10 @@
 "https://ccwny.org/catholic-charities-hosting-back-to-school-socks-and-undergarment-drive-2/": {
 "status": "ok",
 "facts": {
-"phones": [],
+"phones": [
+"7162181400",
+"7163720101"
+],
 "times": []
 },
 "seen": "2026-12-31",
@@ -1367,8 +1380,14 @@
 "https://chcb.net/locations/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"7169869199"
+],
+"times": [
+"5pm",
+"8am",
+"8pm"
+]
 },
 "seen": "2026-12-31",
 "misses": 0
@@ -1485,7 +1504,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 179,
+"misses": 180,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3016,7 +3035,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 179,
+"misses": 180,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3055,7 +3074,7 @@
 "misses": 0
 },
 "https://gis.tiogacountyny.gov/departments/mental-hygiene/mh-contacts/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "6076870200",
@@ -3082,7 +3101,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 147,
+"misses": 148,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -3749,7 +3768,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 179,
+"misses": 180,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3757,7 +3776,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 179,
+"misses": 180,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3811,7 +3830,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 51,
+"misses": 52,
 "first_miss": "2026-12-06",
 "reported": true
 },
@@ -3939,12 +3958,10 @@
 "misses": 0
 },
 "https://lgbtqcenters.org/LGBTCenters/Center/6702/Pride-Center-of-Western-New-York": {
-"status": "gone",
+"status": "http 429",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 179,
-"first_miss": "2026-10-16",
-"reported": true
+"misses": 0
 },
 "https://lifelinesupport.org/do-i-qualify/": {
 "status": "ok",
@@ -4095,8 +4112,39 @@
 "https://mohawkvalleyliving.com/giving-back/feeding-hope-across-the-mohawk-valley/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"3154293310",
+"3155259206",
+"3157353289",
+"3158949917",
+"3159275021",
+"5182342568",
+"5182343581",
+"5187257110",
+"5187525270",
+"5187740872",
+"5188424202",
+"6075478902"
+],
+"times": [
+"10:00am",
+"11:00am",
+"11:30am",
+"12:00pm",
+"12:30pm",
+"1:00pm",
+"1:30pm",
+"2:00pm",
+"3:00pm",
+"3:30pm",
+"4:00pm",
+"4:30pm",
+"5:00pm",
+"5:30pm",
+"6:00pm",
+"8:30am",
+"9:00am"
+]
 },
 "seen": "2026-12-31",
 "misses": 0
@@ -4116,7 +4164,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 53,
+"misses": 54,
 "first_miss": "2026-12-05",
 "reported": true
 },
@@ -4706,7 +4754,7 @@
 "misses": 0
 },
 "https://nyslittree.org/locations/dunkirk-public-library/": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "7163662511",
@@ -5089,10 +5137,10 @@
 "5852689246",
 "5852689370",
 "5852689803",
-"5854372206",
 "5854663737",
 "5855931090",
 "5855935600",
+"5859282544",
 "5859681666",
 "5859732222",
 "6073563608",
@@ -5357,7 +5405,10 @@
 "https://senecacountyhealthny.gov/?p=6012": {
 "status": "ok",
 "facts": {
-"phones": [],
+"phones": [
+"3155391920",
+"3155391945"
+],
 "times": []
 },
 "seen": "2026-12-31",
@@ -5539,7 +5590,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 179,
+"misses": 180,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -5550,7 +5601,7 @@
 "times": []
 },
 "seen": "2026-12-31",
-"misses": 97,
+"misses": 98,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -5608,7 +5659,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 179,
+"misses": 180,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6189,7 +6240,7 @@
 "misses": 0
 },
 "https://wellnow.com/urgent-care-centers/new-york/jamestown/15-s-main-street-14701/occupational-medicine": {
-"status": "ok",
+"status": "http 403",
 "facts": {
 "phones": [
 "7162701685",
@@ -6417,14 +6468,10 @@
 "status": "ok",
 "facts": {
 "phones": [
-"3153768202",
 "8442451922",
 "8886969211"
 ],
-"times": [
-"3pm",
-"9am"
-]
+"times": []
 },
 "seen": "2026-12-31",
 "misses": 0
@@ -6483,7 +6530,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 179,
+"misses": 180,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6491,15 +6538,25 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 179,
+"misses": 180,
 "first_miss": "2026-10-16",
 "reported": true
 },
 "https://www.alleganyco.gov/community-services-2/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"5852687612",
+"5855931991",
+"5855937104",
+"8884483367"
+],
+"times": [
+"4:00pm",
+"4:30pm",
+"7:00pm",
+"8:30am"
+]
 },
 "seen": "2026-12-31",
 "misses": 0
@@ -6507,8 +6564,21 @@
 "https://www.alleganyco.gov/departments/office-for-the-aging/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"5852687612",
+"5852689390",
+"5855932533",
+"8002733900",
+"8662689390"
+],
+"times": [
+"1:00pm",
+"1:30pm",
+"2:30pm",
+"3:00pm",
+"4:00pm",
+"8:00am"
+]
 },
 "seen": "2026-12-31",
 "misses": 0
@@ -6516,8 +6586,24 @@
 "https://www.alleganyco.gov/departments/social-services/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"5852687612",
+"5852689316",
+"5852689319",
+"5852689415",
+"5852689422",
+"5852689479",
+"5852689622",
+"8003423720",
+"8003462211",
+"8776298104",
+"8882084485"
+],
+"times": [
+"10:00am",
+"4:00pm",
+"8:30am"
+]
 },
 "seen": "2026-12-31",
 "misses": 0
@@ -6525,8 +6611,15 @@
 "https://www.alleganyco.gov/health-department/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"5852687612",
+"5852689250",
+"5852689264"
+],
+"times": [
+"4:00pm",
+"8:30am"
+]
 },
 "seen": "2026-12-31",
 "misses": 0
@@ -6700,35 +6793,34 @@
 "7168588900"
 ],
 "times": [
-"10:00am",
 "10:15am",
 "10:30am",
 "10am",
 "11:00am",
 "12:00pm",
-"12:15pm",
-"12:30pm",
 "12pm",
 "1:00pm",
-"1:15pm",
 "1:30pm",
 "2:00pm",
 "2:30pm",
 "3:00pm",
 "3:30pm",
 "4:00pm",
+"4:15pm",
 "4:30pm",
+"4:45pm",
 "4pm",
 "5:00pm",
 "5:50pm",
 "5pm",
+"6:00pm",
 "6am",
 "6pm",
+"7:00pm",
 "8am",
 "8pm",
-"9:30am",
-"9am",
-"noon"
+"9:00am",
+"9am"
 ]
 },
 "seen": "2026-12-31",
@@ -6763,7 +6855,7 @@
 ]
 },
 "seen": "2026-12-31",
-"misses": 84,
+"misses": 85,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -7000,7 +7092,10 @@
 "https://www.chsbuffalo.org/services/nurse-family-partnership": {
 "status": "ok",
 "facts": {
-"phones": [],
+"phones": [
+"7167062112",
+"7167062482"
+],
 "times": []
 },
 "seen": "2026-12-31",
@@ -8021,8 +8116,14 @@
 "https://www.fjcsafe.org/contact/": {
 "status": "ok",
 "facts": {
-"phones": [],
-"times": []
+"phones": [
+"7165587233"
+],
+"times": [
+"4:00pm",
+"5pm",
+"8:30am"
+]
 },
 "seen": "2026-12-31",
 "misses": 0
@@ -8067,7 +8168,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 179,
+"misses": 180,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -8087,14 +8188,17 @@
 "status": "ok",
 "facts": {
 "phones": [
+"5852835200",
 "5853441421",
 "5853453080"
 ],
 "times": [
 "3:00pm",
+"3pm",
 "5:00pm",
 "8:00am",
-"9:00am"
+"9:00am",
+"9am"
 ]
 },
 "seen": "2026-12-31",
@@ -8702,18 +8806,16 @@
 "misses": 0
 },
 "https://www.lgbtqcenters.org/LGBTCenters/Center/6690/GLYS-Gay-and-Lesbian-Youth-Services-of-WNY-Inc": {
-"status": "gone",
+"status": "http 429",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 179,
-"first_miss": "2026-10-16",
-"reported": true
+"misses": 0
 },
 "https://www.livingstoncountyny.gov/DocumentCenter/View/14777": {
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 30,
+"misses": 31,
 "first_miss": "2026-12-16",
 "reported": true
 },
@@ -8744,7 +8846,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 19,
+"misses": 20,
 "first_miss": "2026-12-22",
 "reported": true
 },
@@ -8774,7 +8876,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 150,
+"misses": 151,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -9014,7 +9116,7 @@
 "misses": 0
 },
 "https://www.nny360.com/news/publicservicenews/24-7-mental-health-crisis-line-launched-for-jefferson-and-lewis-counties/article_4fedde89-238f-5736-af51-7987f722819f.html": {
-"status": "ok",
+"status": "http 429",
 "facts": {
 "phones": [
 "3154050696",
@@ -9234,7 +9336,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 179,
+"misses": 180,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9609,7 +9711,7 @@
 "misses": 0
 },
 "https://www.salamancany.gov/public-transportation.html": {
-"status": "ok",
+"status": "http 429",
 "facts": {
 "phones": [
 "5855931738",
@@ -9790,7 +9892,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 17,
+"misses": 18,
 "first_miss": "2026-12-23",
 "reported": true
 },
@@ -9798,7 +9900,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 135,
+"misses": 136,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -9904,7 +10006,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2026-12-31",
-"misses": 140,
+"misses": 141,
 "first_miss": "2026-10-21",
 "reported": true
 },
@@ -9928,7 +10030,7 @@
 "misses": 0
 },
 "https://www.upmc.com/services/womens-health/locations/northwest-pa-ny/jamestown/17-sherman-st-suite-2100": {
-"status": "error",
+"status": "ok",
 "facts": {
 "phones": [
 "4126478762",
@@ -10366,8 +10468,8 @@
 "facts": {
 "phones": [],
 "times": [
+"10:20am",
 "10:31pm",
-"3:13pm",
 "8:30pm"
 ]
 },
