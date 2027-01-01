@@ -477,7 +477,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 13,
+"misses": 14,
 "first_miss": "2026-12-26",
 "reported": true
 },
@@ -591,7 +591,7 @@
 "misses": 0
 },
 "https://buffalo.com/community/haircuts-for-those-in-need-offers-transformational-trims/article_c5265b8e-6ebb-11ef-8533-2b87ecbd01f2.html": {
-"status": "ok",
+"status": "http 429",
 "facts": {
 "phones": [],
 "times": []
@@ -639,7 +639,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 126,
+"misses": 127,
 "first_miss": "2026-10-29",
 "reported": true
 },
@@ -1504,7 +1504,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 181,
+"misses": 182,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -2738,15 +2738,13 @@
 "misses": 0
 },
 "https://ecmc.edu/?p=12270": {
-"status": "gone",
+"status": "error",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 1,
-"first_miss": "2027-01-01",
-"reported": false
+"misses": 0
 },
 "https://ecmc.edu/health-services-and-doctors/behavioral-health/cpep-comprehensive-psychiatric-emergency-program": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7168983000"
@@ -3037,7 +3035,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 181,
+"misses": 182,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3103,7 +3101,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 149,
+"misses": 150,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -3770,7 +3768,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 181,
+"misses": 182,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3778,7 +3776,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 181,
+"misses": 182,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -3832,7 +3830,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 53,
+"misses": 54,
 "first_miss": "2026-12-06",
 "reported": true
 },
@@ -3963,7 +3961,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 1,
+"misses": 2,
 "first_miss": "2027-01-01",
 "reported": false
 },
@@ -4168,7 +4166,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 55,
+"misses": 56,
 "first_miss": "2026-12-05",
 "reported": true
 },
@@ -5142,13 +5140,13 @@
 "5852689370",
 "5852689803",
 "5854372206",
+"5854663737",
 "5855931090",
 "5855935600",
-"5859282544",
 "5859681666",
 "5859732222",
 "6073563608",
-"6074788448",
+"6075873992",
 "6075878877"
 ],
 "times": []
@@ -5593,7 +5591,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 181,
+"misses": 182,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -5604,7 +5602,7 @@
 "times": []
 },
 "seen": "2027-01-01",
-"misses": 99,
+"misses": 100,
 "first_miss": "2026-11-12",
 "reported": true
 },
@@ -5662,7 +5660,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 181,
+"misses": 182,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6471,10 +6469,14 @@
 "status": "ok",
 "facts": {
 "phones": [
+"3153768202",
 "8442451922",
 "8886969211"
 ],
-"times": []
+"times": [
+"3pm",
+"9am"
+]
 },
 "seen": "2027-01-01",
 "misses": 0
@@ -6533,7 +6535,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 181,
+"misses": 182,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6541,7 +6543,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 181,
+"misses": 182,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -6786,7 +6788,7 @@
 "misses": 0
 },
 "https://www.buffalolib.org/locations-hours/central-downtown-buffalo": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7168420051",
@@ -6830,13 +6832,13 @@
 "misses": 0
 },
 "https://www.buffalolib.org/sites/default/files/services/Connections%20Guide%202025-2026%20Booklet.pdf": {
-"status": "ok",
+"status": "error",
 "facts": null,
 "seen": "2027-01-01",
 "misses": 0
 },
 "https://www.buffalolib.org/sites/default/files/users/dcteam/new-releases/2023/Food%20Pantry%20Final.pdf": {
-"status": "ok",
+"status": "error",
 "facts": null,
 "seen": "2027-01-01",
 "misses": 0
@@ -6858,7 +6860,7 @@
 ]
 },
 "seen": "2027-01-01",
-"misses": 86,
+"misses": 87,
 "first_miss": "2026-11-18",
 "reported": true
 },
@@ -7277,7 +7279,7 @@
 "misses": 0
 },
 "https://www.ecmc.edu/ecmc-opens-new-center-for-dental-care/": {
-"status": "ok",
+"status": "error",
 "facts": {
 "phones": [
 "7162187399",
@@ -8171,7 +8173,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 181,
+"misses": 182,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -8593,7 +8595,7 @@
 "misses": 0
 },
 "https://www.jamestownny.gov/city-clerk/birth-death-and-marriage-records": {
-"status": "ok",
+"status": "http 503",
 "facts": {
 "phones": [],
 "times": [
@@ -8812,7 +8814,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 1,
+"misses": 2,
 "first_miss": "2027-01-01",
 "reported": false
 },
@@ -8820,7 +8822,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 32,
+"misses": 33,
 "first_miss": "2026-12-16",
 "reported": true
 },
@@ -8851,7 +8853,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 21,
+"misses": 22,
 "first_miss": "2026-12-22",
 "reported": true
 },
@@ -8881,7 +8883,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 152,
+"misses": 153,
 "first_miss": "2026-10-17",
 "reported": true
 },
@@ -9341,7 +9343,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 181,
+"misses": 182,
 "first_miss": "2026-10-16",
 "reported": true
 },
@@ -9897,7 +9899,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 19,
+"misses": 20,
 "first_miss": "2026-12-23",
 "reported": true
 },
@@ -9905,7 +9907,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 137,
+"misses": 138,
 "first_miss": "2026-10-23",
 "reported": true
 },
@@ -9916,7 +9918,7 @@
 "misses": 0
 },
 "https://www.the-reporter.net/stories/food-assistance-resources,71750": {
-"status": "ok",
+"status": "http 403",
 "facts": {
 "phones": [
 "6072144055",
@@ -10011,7 +10013,7 @@
 "status": "gone",
 "facts": null,
 "seen": "2027-01-01",
-"misses": 142,
+"misses": 143,
 "first_miss": "2026-10-21",
 "reported": true
 },
@@ -10474,9 +10476,10 @@
 "phones": [],
 "times": [
 "12:01am",
-"2:08pm",
+"7:00am",
 "7:05pm",
-"8:20pm"
+"8:20pm",
+"midnight"
 ]
 },
 "seen": "2027-01-01",
